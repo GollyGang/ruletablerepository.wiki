@@ -1,5 +1,5 @@
 <!--- ************** IMPORTANT **************************************************
-If you change this page, please update the Golly Access Point too!
+If you change this page, please update the Golly Access Point too! Do it here:
 https://github.com/timhutton/ruletablerepository/edit/gh-pages/GollyAccessPoint.html 
 Golly uses this page (via Help | Online Archives) to enable direct download of our
 rules and patterns into Golly.
