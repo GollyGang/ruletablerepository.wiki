@@ -1,29 +1,8 @@
-<a href='Hidden comment: 
-====================================================================
-
+<!--- 
 *** IMPORTANT **
-
 If you change this page, please update the Golly Access Point too!
-
-http://code.google.com/p/ruletablerepository/wiki/GollyAccessPoint
-
-====================================================================
-'></a>
-
-
-<p align='right'><a href='http://code.google.com/p/ruletablerepository/source/list?path=/wiki/TheRules.wiki'>Detailed page changes</a></p>
-
-
----
-
-
-<h1>Contents:</h1>
-
-
-
-
----
-
+https://github.com/timhutton/ruletablerepository/edit/gh-pages/GollyAccessPoint.html 
+-->
 
 # The Rule Tables: #
 
