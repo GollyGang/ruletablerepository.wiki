@@ -5,7 +5,7 @@ Renato Nobili extended von Neumann's 29-state CA to allow easier crossing of wir
 
 **Rule Table:** [Nobili32.table](http://www.sq3.org.uk/files/Nobili32.table)
 
-http://ruletablerepository.googlecode.com/files/nobili32-big.PNG
+http://timhutton.github.io/ruletablerepository/downloads/nobili32-big.PNG
 
 # Details #
 
