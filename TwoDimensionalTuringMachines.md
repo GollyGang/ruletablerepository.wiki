@@ -1,9 +1,3 @@
-<b>Table of Contents:</b>
-
-
-
----
-
 
 ## News ##
   * <b>10th Feb 2013:</b> Georgi Gochev reports a new 2-state 2-color relative-movement non-halting busy beaver: 7.735 billion steps.
@@ -30,11 +24,11 @@ The majority of this article is concerned with Turing machines on a square grid,
 Relative-movement Turing machines and 2D Turing machines have been investigated by many people over the years (both extensions are very obvious) but there are only a few papers:
 
   * Hartmanis, J. and Stearns, R. E. (1965) "On the Computational Complexity of Algorithms" Transactions of the American Mathematical Society, 117: 285-306.
-> > Pascal Michel [tells us](http://www.logique.jussieu.fr/~michel/ha#2d) that this paper discusses 2D Turing machines. I haven't seen a copy myself.
-  * [Brady, Allen H. (1995) "The Busy Beaver Game and the Meaning of Life". In: Herken, R. "The Universal Turing Machine: a half-century survey".](http://books.google.co.uk/books?id=YafIDVd1Z68C&lpg=PP1&ots=MZUbd8ijxj&dq=universal%20turing%20machine%20herken&pg=PA237#v=onepage&q=&f=false)
-> > He considered "TurNing" machines (an independent invention of Turmites) and found 2-state 2-color machines that ran for 121 steps and printed 37 non-zero cells before halting. He did the same test on a triangular grid and found machines that took 171 steps and printed 39 non-zero cells before halting. He found a 3-state 2-color triangular grid machine that took 1721 steps and printed 351 non-zero cells before halting but the search was limited to 2,000 iterations.
+    Pascal Michel [tells us](http://www.logique.jussieu.fr/~michel/ha#2d) that this paper discusses 2D Turing machines. I haven't seen a copy myself.
+  * [Brady, Allen H. (1995) "The Busy Beaver Game and the Meaning of Life". In: Herken, R. "The Universal Turing Machine: a half-century survey".](    http://books.google.co.uk/books?id=YafIDVd1Z68C&lpg=PP1&ots=MZUbd8ijxj&dq=universal%20turing%20machine%20herken&pg=PA237#v=onepage&q=&f=false)
+    He considered "TurNing" machines (an independent invention of Turmites) and found 2-state 2-color machines that ran for 121 steps and printed 37 non-zero cells before halting. He did the same test on a triangular grid and found machines that took 171 steps and printed 39 non-zero cells before halting. He found a 3-state 2-color triangular grid machine that took 1721 steps and printed 351 non-zero cells before halting but the search was limited to 2,000 iterations.
   * Wolfram, S. (2002) "A New Kind of Science"
-> > He has [a section on 2D Turing machines](http://www.wolframscience.com/nksonline/section-5.3).
+    He has [a section on 2D Turing machines](http://www.wolframscience.com/nksonline/section-5.3).
 
 ## Make your own Turmites ##
 
@@ -63,11 +57,11 @@ This is a list of the best known [busy beavers](http://en.wikipedia.org/wiki/Bus
 
 **Absolute movement**
 
-| | <b>2-state</b> | <b>3-state</b> | <b>4-state</b> | <b>5-state</b> |
-|:|:---------------|:---------------|:---------------|:---------------|
-| <b>2-color</b> | 1D: 6 (4)<br>2D: 6 (4)<br>3D: 6 (4)<br>4D+?: 6 (4) <table><thead><th> 1D: 21 (6)<br>2D: 32 (11)<br>3D: 32 (11)<br>4D+: ? </th><th> 1D: 107 (13)<br>2D: 4,632 (244)<br>3D+: ? </th><th> 1D: 47,176,870 (4,098)<br>2D: 25,772,988,638 (935,508,401)<br>3D+: ? </th></thead><tbody>
-<tr><td> <b>3-color</b> </td><td> 1D: 38 (9)<br>2D: 38 (10)<br>3D: 38 (10)<br>4D+: ? </td><td>  </td><td>  </td></tr>
-<tr><td> <b>4-color</b> </td><td> 1D: 3,932,964 (2,050)<br>2D+: ? </td><td>  </td><td>  </td></tr></tbody></table>
+|  | <b>2-state</b> | <b>3-state</b> | <b>4-state</b> | <b>5-state</b> |
+|:-|:---------------|:---------------|:---------------|:---------------|
+| <b>2-color</b> | 1D: 6 (4)<br>2D: 6 (4)<br>3D: 6 (4)<br>4D+?: 6 (4) | 1D: 21 (6)<br>2D: 32 (11)<br>3D: 32 (11)<br>4D+: ? | 1D: 107 (13)<br>2D: 4,632 (244)<br>3D+: ? | 1D: 47,176,870 (4,098)<br>2D: 25,772,988,638 (935,508,401)<br>3D+: ? |
+| <b>3-color</b> | 1D: 38 (9)<br>2D: 38 (10)<br>3D: 38 (10)<br>4D+: ? |  |  |
+| <b>4-color</b> | 1D: 3,932,964 (2,050)<br>2D+: ? |  |  |
 
 <b>Relative movement</b>
 
