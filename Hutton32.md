@@ -1,6 +1,6 @@
 # Introduction #
 
-Tim Hutton modified the [Nobili32](Nobili32.md) ruleset to allow simpler construction and rotational invariance. This has led to him being able to construct a form of replicator based on a repeater-emitter loop, similar to Langton's loops.
+Tim Hutton modified the [Nobili32](Nobili32) ruleset to allow simpler construction and rotational invariance. This has led to him being able to construct a form of replicator based on a repeater-emitter loop, similar to Langton's loops.
 
 
 
@@ -18,9 +18,9 @@ Rotational invariance also means that the machine can construct itself in differ
 
 Hutton's replicator contains a simple repeater-emitter loop, like Langton's loops. This means that the instructions are interpreted very quickly, unlike in the classic replicators of von Neumann's and Nobili's cellular automata. More specifically, Hutton's replicator reads the instruction in linear time, whereas the others read them in quadratic time. Hutton's replicator takes just 44,201 timesteps to replicate.
 
-Note that an active tape is not a prerequisite for linear tape-reading. It is possible to build a machine that uses clocks to constantly send out pulses, which are used to read the tape. Adam P. Goucher has built [a configuration](http://ruletablerepository.googlecode.com/files/linear-constructor.zip) in Nobili's rule that replicates in just 2.08 million generations, which is over three orders of magnitude faster than any other replicator in the rule. Hutton's ingenious replicator is still over 40 times faster!
+Note that an active tape is not a prerequisite for linear tape-reading. It is possible to build a machine that uses clocks to constantly send out pulses, which are used to read the tape. Adam P. Goucher has built [a configuration](http://timhutton.github.io/ruletablerepository/downloads/linear-constructor.zip) in Nobili's rule that replicates in just 2.08 million generations, which is over three orders of magnitude faster than any other replicator in the rule. Hutton's ingenious replicator is still over 40 times faster!
 
-The body of Tim hutton's replicator, excluding the tape, is very small compared to the replicators of von Neumann's and Nobili's cellular automata. Indeed, it is compact due to its simplicity - it is nowhere near as complex as the classic replicators. The corpus of the machine only performs the following operations:
+The body of Tim Hutton's replicator, excluding the tape, is very small compared to the replicators of von Neumann's and Nobili's cellular automata. Indeed, it is compact due to its simplicity - it is nowhere near as complex as the classic replicators. The corpus of the machine only performs the following operations:
 
   1. detect a unique mark on the tape as it goes round.
   1. starts and stops a 6-period clock, which extends the tape.
