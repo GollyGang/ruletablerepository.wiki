@@ -176,7 +176,7 @@ If there is a rule that doesn't fit into one of the above sections, nor does it 
 | 2012 | [Snakes](http://timhutton.github.io/ruletablerepository/downloads/Snakes.zip) | A rule by Dean Hickerson in which thin snake-like objects appear to move randomly. For more details, see README.txt in the zip file. | ![http://timhutton.github.io/ruletablerepository/downloads/Snakes.png](http://timhutton.github.io/ruletablerepository/downloads/Snakes.png) |
 | 2012 | [Ships](http://timhutton.github.io/ruletablerepository/downloads/ships2.zip) | By Alan Tennant. For construction of large 4 state ships. Based on discoveries in WWEJ3. | ![http://timhutton.github.io/ruletablerepository/downloads/2dlkd55.png](http://timhutton.github.io/ruletablerepository/downloads/2dlkd55.png) |
 | 2013 | [Pilot](http://timhutton.github.io/ruletablerepository/downloads/Pilot.zip) | Pilot - rule with a 2-cell spaceship - it was meant to multiply by collisions and it showed up, that bigger soups are exploding. | ![http://timhutton.github.io/ruletablerepository/downloads/Golly_Pilot_mini.png](http://timhutton.github.io/ruletablerepository/downloads/Golly_Pilot_mini.png) |
-
+| 2015 | [Waves]((http://timhutton.github.io/ruletablerepository/downloads/Waves.zip) | Waves by Luís Câmara is a model of electromagnetic waves. | ![](http://timhutton.github.io/ruletablerepository/downloads/Waves.png) |
 ---
 
 
