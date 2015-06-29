@@ -51,11 +51,11 @@ These are just some ideas - please edit or comment to add your opinions. For a g
 <h2>Exotic neighborhoods</h2>
 
 <table><thead><th> neighborhood </th><th> transitions </th><th> symmetries </th><th> image </th></thead><tbody>
-<tr><td> Penrose P3 tiling </td><td> <code>c,n1..n4 : c'</code> </td><td> permutation </td><td> ![](http://timhutton.github.io/ruletablerepository/downloads/Penrose.PNG) </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/Demitesseractic_honeycomb'>F4_lattice</a> </td><td> <code>c,n1..n16 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> ![](http://timhutton.github.io/ruletablerepository/downloads/F4lattice.PNG) </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/Icositetrachoric_honeycomb'>D4_lattice</a> </td><td> <code>c,n1..n24 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> ![](http://timhutton.github.io/ruletablerepository/downloads/D4lattice.PNG) </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/E8_lattice'>E8_lattice</a> </td><td> <code>c,n1..n240 : c'</code> </td><td> none, rotate348364800, rotate348364800reflect, permutation </td><td> ![](http://timhutton.github.io/ruletablerepository/downloads/E8.PNG) </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/Leech_lattice'>Leech_lattice</a> </td><td> <code>c,n1..n196560 : c'</code> </td><td> none, rotate8315553613086720000, rotate8315553613086720000reflect, permutation </td><td> ![](http://timhutton.github.io/ruletablerepository/downloads/leechLattice.PNG) </td></tr></tbody></table>
+<tr><td> Penrose P3 tiling </td><td> <code>c,n1..n4 : c'</code> </td><td> permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/Penrose.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/Demitesseractic_honeycomb'>F4_lattice</a> </td><td> <code>c,n1..n16 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/F4lattice.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/Icositetrachoric_honeycomb'>D4_lattice</a> </td><td> <code>c,n1..n24 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/D4lattice.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/E8_lattice'>E8_lattice</a> </td><td> <code>c,n1..n240 : c'</code> </td><td> none, rotate348364800, rotate348364800reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/E8.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/Leech_lattice'>Leech_lattice</a> </td><td> <code>c,n1..n196560 : c'</code> </td><td> none, rotate8315553613086720000, rotate8315553613086720000reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/leechLattice.PNG"> </td></tr></tbody></table>
 
 Brian Prentice and others have done some work on CA that run on arbitrary tilings: <a href='http://linuxenvy.com/bprentice/TiledCA/TiledCA.html'>http://linuxenvy.com/bprentice/TiledCA/TiledCA.html</a>
 
