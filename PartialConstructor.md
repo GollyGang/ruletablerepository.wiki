@@ -16,7 +16,7 @@ William R. Buckley's partial constructor is very regular, and is based on a repl
 
 ## Goucher's partial constructor ##
 
-Adam P. Goucher sacrificed the regularity of Buckley's machine in order to reduce the size and replication time of the machine. His machine is implemented in [Nobili32](Nobili32.md), and replicates roughly 800 times faster than Buckley's original partial constructor.
+Adam P. Goucher sacrificed the regularity of Buckley's machine in order to reduce the size and replication time of the machine. His machine is implemented in [Nobili32](Nobili32), and replicates roughly 800 times faster than Buckley's original partial constructor.
 
 
 
