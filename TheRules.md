@@ -21,7 +21,7 @@ Von Neumann, famous for inventing parallel processing and the concept of storing
 
 ## Codd's CA and descendents ##
 
-Codd produced a CA that had far fewer states than Von Neumann's original 29-state rule, it also allowed rotational invariance. [His design](CoddsDesign.md) for a self-replicating machine is much more complex, and Tim Hutton has only recently implemented it. Adam P. Goucher made [a universal constructor](http://golly.cvs.sourceforge.net/viewvc/*checkout*/golly/golly/src/Patterns/Other-Rules/Codd/Goucher-replicator.rle.gz) that replicates much faster. However, Goucher's machine is inferior to the Codd-Hutton machine, as it is incapable of computation.
+Codd produced a CA that had far fewer states than Von Neumann's original 29-state rule, it also allowed rotational invariance. [His design](CoddsDesign) for a self-replicating machine is much more complex, and Tim Hutton has only recently implemented it. Adam P. Goucher made [a universal constructor](http://golly.cvs.sourceforge.net/viewvc/*checkout*/golly/golly/src/Patterns/Other-Rules/Codd/Goucher-replicator.rle.gz) that replicates much faster. However, Goucher's machine is inferior to the Codd-Hutton machine, as it is incapable of computation.
 
 Tim Hutton has recently released a paper, outlining Codd's self-replicating machine and describing his implementation. The tape for self-replication is almost 207 000 000 bits in length!
 
