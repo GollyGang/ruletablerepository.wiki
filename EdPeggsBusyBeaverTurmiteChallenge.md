@@ -41,7 +41,7 @@ Turmites (1-state 4-color) that last more than a billion steps, or that have int
 
 <h3>Resolved 1-state 5-color relative movement turmites</h3>
 
-Turmites (1-state 5-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <b>615</b> unresolved turmites listed at the subpage, UnresolvedTurmites1States5Colors.<br>
+Turmites (1-state 5-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <b>615</b> unresolved turmites listed at the subpage, <a href='UnresolvedTurmites1States5Colors'>UnresolvedTurmites1States5Colors</a>.<br>
 
 | code | outcome | image |
 |:-----|:--------|:-----:|
@@ -211,7 +211,7 @@ The population numbers are not the same as the area (number of unique visited ce
 
 <h3>Unresolved 1-state 5-color relative movement turmites</h3>
 
-There are <b>612</b> turmites listed at UnresolvedTurmites1States5Colors.<br>
+There are <b>612</b> turmites listed at <a href='UnresolvedTurmites1States5Colors'>UnresolvedTurmites1States5Colors</a>.<br>
 <br>
 I've run the first six of the list for 20 trillion steps. Here's step 20 trillion, and 20T+1. At around 21.5 trillion, I had a power failure.<br>
 <img src='http://www.mathpuzzle.com/t15s20T.gif' />
@@ -221,7 +221,7 @@ I've run the first six of the list for 20 trillion steps. Here's step 20 trillio
 
 <h3>Unresolved 2-state 2-color relative movement turmites</h3>
 
-The list of <b>570</b> 2s2c turmites is at UnresolvedTurmites2States2Colors. All have been run to 1.6 billion steps. Listed below are interesting runs for over 500 billion, all others should go to the subpage.<br>
+The list of <b>570</b> 2s2c turmites is at <a href='UnresolvedTurmites2States2Colors'>UnresolvedTurmites2States2Colors</a>. All have been run to 1.6 billion steps. Listed below are interesting runs for over 500 billion, all others should go to the subpage.<br>
 <br>
 <table><thead><th> <code>{{{1,2,0},{1,8,1}},{{1,8,1},{0,8,0}}}</code> </th><th> Still chaotic at 1,021,280,049,658<br>Area = ~209,174,272 </th><th> <a href='http://timhutton.github.io/ruletablerepository/downloads/t22r120181181080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t22r120181181080_small.png' /></a> </th></thead><tbody>
 <tr><td> <code>{{{1,2,1},{0,4,0}},{{1,8,1},{1,8,0}}}</code> </td><td> Still chaotic at 567,287,499,009<br>Area = ~216,398,592</td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t22r121040181180.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t22r121040181180_small.png' /></a> </td></tr>
