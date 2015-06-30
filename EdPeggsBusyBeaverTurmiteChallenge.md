@@ -26,16 +26,18 @@ Turmites (1-state 3-color) that last more than 2 million steps. There are <a hre
 <h3>Resolved 1-state 4-color relative movement turmites</h3>
 
 Turmites (1-state 4-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>94 unresolved 1s4c turmites</a>.<br>
-<br>
-<table><thead><th> <code>{{{1,4,0},{2,2,0},{3,8,0},{0,8,0}}}</code> </th><th> <b>Highway at 6,650,200,000</b> <br>by Georgi Gochev </th><th> <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r140220380080_small.png' />  </th></thead><tbody>
-<tr><td> <code>{{{1,2,0},{2,8,0},{3,1,0},{1,4,0}}}</code> </td><td> Wedge at 5,928,300,000 <br>by Georgi Gochev </td><td> <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120280310140_small.png' />  </td></tr>
-<tr><td> <code>{{{1,4,0},{2,2,0},{3,2,0},{2,8,0}}}</code> </td><td> Highway at 4,915,000,000 <br>by Georgi Gochev </td><td> <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r140220320280_small.png' />  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,4,0},{3,2,0},{3,1,0}}}</code> </td><td> Dual Highway at 4,391,220,000 +10000<br>by Dean Hickerson </td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120240320310.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120240320310_small.png' /></a>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,4,0},{3,4,0},{0,8,0}}}</code> </td><td> Highway at 1,589,104,000 +1,000 </td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120240340080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120240340080_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,4,0},{2,2,0},{3,8,0},{0,2,0}}}</code> </td><td> Highway at 1,468,709,000 +1000<br>by Ed Pegg Jr </td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r140220380020.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r140220380020_small.png' /></a>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,4,0},{3,2,0},{0,1,0}}}</code> </td><td> Highway at 1,167,460,000 <br>by Georgi Gochev </td><td> <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120240320010_small.png' />  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,2,0},{3,4,0},{0,8,0}}}</code> </td><td> High-period highway at 255,030,000 +10,000<br>By Ed Pegg Jr </td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340080_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0},{2,2,0},{3,4,0},{0,4,0}}}</code> </td><td> High-period highway at 148,485,000 +1,000 <br>By Ed Pegg Jr</td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340040.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340040_small.png' /></a>  </td></tr></tbody></table>
+
+| code | outcome | image |
+|:-----|:--------|:-----:|
+| <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {0,8,0}}}</code> | Highway at 6,650,200,000 <br>by Georgi Gochev | <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r140220380080_small.png' />  |
+| <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {1,4,0}}}</code> | Wedge at 5,928,300,000 <br>by Georgi Gochev | <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120280310140_small.png' />  |
+| <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {2,8,0}}}</code> | Highway at 4,915,000,000 <br>by Georgi Gochev | <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r140220320280_small.png' />  |
+| <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {3,1,0}}}</code> | Dual Highway at 4,391,220,000 +10000<br>by Dean Hickerson | <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120240320310.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120240320310_small.png' /></a>  |
+| <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {0,8,0}}}</code> | Highway at 1,589,104,000 +1,000 | <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120240340080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120240340080_small.png' /></a> |
+| <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {0,2,0}}}</code> | Highway at 1,468,709,000 +1000<br>by Ed Pegg Jr | <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r140220380020.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r140220380020_small.png' /></a>  |
+| <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {0,1,0}}}</code> | Highway at 1,167,460,000 <br>by Georgi Gochev | <img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120240320010_small.png' />  |
+| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,8,0}}}</code> | High-period highway at 255,030,000 +10,000<br>By Ed Pegg Jr | <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340080_small.png' /></a> |
+| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,4,0}}}</code> | High-period highway at 148,485,000 +1,000 <br>By Ed Pegg Jr | <a href='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340040.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t14r120220340040_small.png' /></a>  |
 
 <h3>Resolved 1-state 5-color relative movement turmites</h3>
 
