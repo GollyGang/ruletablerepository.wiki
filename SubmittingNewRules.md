@@ -28,6 +28,7 @@ Ideally, the rule should be presented in a ZIP compressed archive, containing:
   * Display files as needed (.colors, .icons).
   * Several sample patterns (.rle, .mc, etc.) to demonstrate key features; these sample files should contain explanatory comments.
   * A brief description of the rule, including the person who invented it and so on, so we can add some text to TheRules.
+  * A small image (142x40 pixels) to show the rule.
 
 Golly can now open zip files directly, so it's easy to check that your zip file works.
 
