@@ -16,10 +16,12 @@ What turmite runs the longest before becoming predictable?
 <h3>Resolved 1-state 3-color relative movement turmites</h3>
 
 Turmites (1-state 3-color) that last more than 2 million steps. There are <a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved 1s3c turmites</a>.<br>
-<br>
-<table><thead><th> <code>{{{1,2,0},{2,1,0},{0,4,0}}}</code> </th><th> <b>Highway at 67,620,060 +10</b><br>by Hutton/Pegg  </th><th> <a href='http://timhutton.github.io/ruletablerepository/downloads/t13r120210040.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t13r120210040_small.png' /></a> </th></thead><tbody>
-<tr><td> <code>{{{1,4,0},{2,2,0},{1,8,0}}}</code> </td><td> Langton switchback at 18,490,000 +10,000<br>by Ed Pegg Jr </td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t13r140220180.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t13r140220180_small.png' /></a>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,4,0},{0,8,0}}}</code> </td><td> Highway at 2,669,000 +1,000<br>by Ed Pegg Jr </td><td> <a href='http://timhutton.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a>  </td></tr></tbody></table>
+
+| code | outcome| image |
+|:-----|:-------|:------|
+| <code>{{{1,2,0},{2,1,0},{0,4,0}}}</code> | Highway at 67,620,060 +10<br>by Hutton/Pegg | <a href='http://timhutton.github.io/ruletablerepository/downloads/t13r120210040.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t13r120210040_small.png' /></a> |
+| <code>{{{1,4,0},{2,2,0},{1,8,0}}}</code> | Langton switchback at 18,490,000 +10,000<br>by Ed Pegg Jr | <a href='http://timhutton.github.io/ruletablerepository/downloads/t13r140220180.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t13r140220180_small.png' /></a>  |
+| <code>{{{1,2,0},{2,4,0},{0,8,0}}}</code> | Highway at 2,669,000 +1,000<br>by Ed Pegg Jr | <a href='http://timhutton.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a> |
 
 <h3>Resolved 1-state 4-color relative movement turmites</h3>
 
