@@ -49,5 +49,5 @@ Please bear in mind that all content in this repository is available to the publ
 
 If you're a project member you can edit TheRules directly to add your contribution. Some things to bear in mind:
 
-  * Please make sure that the GollyAccessPoint is maintained in sync. The page looks wrong in the wiki but this is deliberate - the content is actually meant for access from Golly (Help menu | Online Archives) and looks fine there.
-  * Please upload your zip files to the file download area so that they are stored here. Currently we link to some files stored elsewhere but this runs the risk of broken links in future.
+  * Please make sure that GollyAccessPoint.html is maintained in sync. This file is used for access from Golly (Help menu | Online Archives).
+  * Please only link to files in our downloads folder. Currently we link to the occasional file stored elsewhere but this runs the risk of broken links in future.
