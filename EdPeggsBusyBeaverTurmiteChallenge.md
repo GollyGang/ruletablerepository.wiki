@@ -6,10 +6,10 @@ What turmite runs the longest before becoming predictable?
 
 |        | 2-color|3-color|4-color|5-color|6-color|
 |:-------|:-------|:------|:------|:------|:------|
-|1-state| 9,977 steps<br><code>{{{1,2,0},{0,8,0}}}</code><br>Langton's Ant <table><thead><th>  67,620,060 +10 steps<br><code>{{{1,2,0},{2,1,0},{0,4,0}}}</code><br>Hutton/Pegg<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved</a> </th><th>  ~6,650,200,000 steps<br><code>{{{1,4,0},{2,2,0},{3,8,0},{0,8,0}}}</code><br>Georgi Gochev<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>94 unresolved</a>  </th><th>  ~217,782,000,000 steps<br><code>{{{1,2,0},{2,4,0},{3,4,0},{4,4,0},{0,8,0}}}</code><br>Ed Pegg Jr<br> <a href='UnresolvedTurmites1States5Colors'>612 unresolved</a> </th><th>  ??? </th></thead><tbody>
-<tr><td>2-state</td><td> 9,533,133,147,000 +2,000 steps<br><code>{{{0,1,1},{0,4,0}}</code>,<br><code>{{1,4,0},{1,2,1}}}</code><br>Mark Jeronimus<br><a href='UnresolvedTurmites2States2Colors'>570 unresolved</a> </td><td>  1.9*10^61 steps<br><code>{{{1,1,1},{0,8,1},{1,1,0}}</code>,<br><code>{{2,8,0},{1,1,0},{1,1,1}}}</code><br>Georgi Gochev </td><td>  ??? </td><td>  ??? </td><td>  ??? </td></tr>
-<tr><td>3-state</td><td> ??? </td><td>  ??? </td><td>  ??? </td><td>  ??? </td><td>  ??? </td></tr>
-<tr><td>4-state</td><td> ??? </td><td>  ??? </td><td>  ??? </td><td>  ??? </td><td>  ??? </td></tr></tbody></table>
+|1-state| 9,977 steps<br><code>{{{1,2,0}, {0,8,0}}}</code><br>Langton's Ant | 67,620,060 +10 steps<br><code>{{{1,2,0}, {2,1,0}, {0,4,0}}}</code><br>Hutton/Pegg<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved</a> | ~6,650,200,000 steps<br><code>{{{1,4,0}, {2,2,0}, {3,8,0}, {0,8,0}}}</code><br>Georgi Gochev<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>94 unresolved</a> | ~217,782,000,000 steps<br><code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code><br>Ed Pegg Jr<br> <a href='UnresolvedTurmites1States5Colors'>612 unresolved</a> | ??? |
+|2-state| 9,533,133,147,000 +2,000 steps<br><code>{{{0,1,1}, {0,4,0}}</code>,<br><code>{{1,4,0}, {1,2,1}}}</code><br>Mark Jeronimus<br><a href='UnresolvedTurmites2States2Colors'>570 unresolved</a> | 1.9*10^61 steps<br><code>{{{1,1,1}, {0,8,1}, {1,1,0}}</code>,<br><code>{{2,8,0}, {1,1,0}, {1,1,1}}}</code><br>Georgi Gochev | ??? | ??? |  ??? |
+|3-state| ??? |  ??? | ??? |  ??? |  ??? |
+|4-state| ??? |  ??? |  ??? | ??? |  ??? |
 
 <h2>Resolved Turmites</h2>
 
