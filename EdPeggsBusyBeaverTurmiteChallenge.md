@@ -42,15 +42,17 @@ Turmites (1-state 4-color) that last more than a billion steps, or that have int
 <h3>Resolved 1-state 5-color relative movement turmites</h3>
 
 Turmites (1-state 5-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <b>615</b> unresolved turmites listed at the subpage, UnresolvedTurmites1States5Colors.<br>
-<br>
-<table><thead><th> <code>{{{1,2,0},{2,4,0},{3,4,0},{4,4,0},{0,8,0}}}</code> </th><th> <b>Highway at 217,782,000,000 +10,000,000</b><br>by Ed Pegg Jr<br>Part of Langton's Ant series </th><th> </th></thead><tbody>
-<tr><td> <code>{{{1,4,0},{2,2,0},{3,8,0},{4,8,0},{3,2,0}}}</code> </td><td>highway at 869,794,833<br>by Ed Pegg Jr </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,2,0},{3,4,0},{4,2,0},{4,1,0}}}</code> </td><td>double highway at 775,686,809<br>by Ed Pegg Jr </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,2,0},{3,4,0},{4,1,0},{0,1,0}}}</code> </td><td>highway 499,990,000<br>by Ed Pegg Jr </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,1,0},{3,2,0},{4,8,0},{0,4,0}}}</code> </td><td>highway at 485,664,513<br>by Ed Pegg Jr </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0},{2,1,0},{3,2,0},{4,1,0},{2,4,0}}}</code> </td><td>highway at 148,978,433<br>by Ed Pegg Jr </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,1,0},{3,4,0},{4,4,0},{4,1,0}}}</code> </td><td>double highway at 136,800,000<br>by Georgi Gochev </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0},{2,4,0},{3,4,0},{4,2,0},{1,8,0}}}</code> </td><td>trap at 35,300,000<br>by Ed Pegg Jr </td><td>  </td></tr></tbody></table>
+
+| code | outcome | image |
+|:-----|:--------|:-----:|
+| <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code> | Highway at 217,782,000,000 +10,000,000<br>by Ed Pegg Jr<br>Part of Langton's Ant series | |
+| <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {4,8,0}, {3,2,0}}}</code> | highway at 869,794,833<br>by Ed Pegg Jr | |
+| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {4,2,0}, {4,1,0}}}</code> | double highway at 775,686,809<br>by Ed Pegg Jr | |
+| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {4,1,0}, {0,1,0}}}</code> | highway 499,990,000<br>by Ed Pegg Jr | |
+| <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {4,8,0}, {0,4,0}}}</code> | highway at 485,664,513<br>by Ed Pegg Jr | |
+| <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {4,1,0}, {2,4,0}}}</code> | highway at 148,978,433<br>by Ed Pegg Jr | |
+| <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {4,4,0}, {4,1,0}}}</code> | double highway at 136,800,000<br>by Georgi Gochev | |
+| <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,2,0}, {1,8,0}}}</code> | trap at 35,300,000<br>by Ed Pegg Jr | |
 
 <h3>Resolved 2-state 2-color relative movement turmites</h3>
 
