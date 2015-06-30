@@ -24,7 +24,7 @@ Yes! This is a community project, so anything of interest to the community shoul
 
 Ideally, the rule should be presented in a ZIP compressed archive, containing:
 
-  * The transition file(s) (.table or .tree) containing comments that describe the states and the transitions.
+  * The transition file(s) (.rule or .table or .tree) containing comments that describe the states and the transitions.
   * Display files as needed (.colors, .icons).
   * Several sample patterns (.rle, .mc, etc.) to demonstrate key features; these sample files should contain explanatory comments.
   * A brief description of the rule, including the person who invented it and so on, so we can add some text to TheRules.
