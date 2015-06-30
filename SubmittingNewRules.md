@@ -1,5 +1,3 @@
-<p align='right'><a href='http://code.google.com/p/ruletablerepository/source/list?path=/wiki/SubmittingNewRules.wiki'>detailed page changes</a></p>
-
 ## Before submitting ##
 
 It's always a good idea to get some feedback before presenting your rule to the world as finished work. Good places to do this are:
@@ -10,9 +8,11 @@ It's always a good idea to get some feedback before presenting your rule to the 
 ## Submission procedure ##
 
 Either:
-> <b>Join this project.</b> Email one of the owners with your Google Account email address to become a project member. You can then add your rules and descriptions and so on.
+* <b>Make a pull request.</b> Make your changes in a fork of the project and get Github to make a pull request from your repo into ours.
 Or:
-> <b>Email</b> your contribution to one of the project members (e.g. [tim.hutton@gmail.com](mailto:tim.hutton@gmail.com)). Put together a zip file as described below.
+* <b>Join this project.</b> Email one of the owners with your Github username to become a project member. You can then add your rules and descriptions and so on.
+Or:
+* <b>Email</b> your contribution to one of the project members (e.g. [tim.hutton@gmail.com](mailto:tim.hutton@gmail.com)). Put together a zip file as described below.
 
 ## Will they be accepted? ##
 
