@@ -67,7 +67,7 @@ DaveG:
 
 I was surprised that I could get the 80+ rules down to just 12 by using the "rotate8" symmetry parameter; I thought I'd be wishing for the "permutation" parameter a lot more fervently!  But HistoricalLife is a fairly simple rule -- I wouldn't always be able to just sit down and list all the not-rotationally-equivalent permutations, without making mistakes.
 
-On the other hand, what we have in Golly right now certainly seems to work pretty well.  I guess the question is pretty much the same as for UnboundVariables:  how many new rules are people going to want to write?  and how user-friendly do we want to make the process of creating new rules?
+On the other hand, what we have in Golly right now certainly seems to work pretty well.  I guess the question is pretty much the same as for [UnboundVariables](UnboundVariables):  how many new rules are people going to want to write?  and how user-friendly do we want to make the process of creating new rules?
 
 TJH:
 
@@ -120,4 +120,4 @@ Or the _Ben's rule_ symmetry (also used in the MRM rule table):
 
 Maybe we should just add a symmetry type when required.
 
-> We now have support (`Scripts/Python/RuleTableToTree.py`) for a 'permute' symmetry, and it seems to be working very well - you can try the rule table above! (I've worked out how to apply permutation-respecting-duplicates _after_ substituting the variables, which means I don't need to generate all `numNeighbors!` (factorial) rules for each transition, only those permutations for which the inputs were different.) As part of the same code I've added a HexagonalNeighborhood too, which addresses one of APG's points. --TJH
+> We now have support (`Scripts/Python/RuleTableToTree.py`) for a 'permute' symmetry, and it seems to be working very well - you can try the rule table above! (I've worked out how to apply permutation-respecting-duplicates _after_ substituting the variables, which means I don't need to generate all `numNeighbors!` (factorial) rules for each transition, only those permutations for which the inputs were different.) As part of the same code I've added a [HexagonalNeighborhood](HexagonalNeighborhood) too, which addresses one of APG's points. --TJH
