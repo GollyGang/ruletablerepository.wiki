@@ -9,53 +9,53 @@ These are just some ideas - please edit or comment to add your opinions. For a g
 
 | neighborhood | transitions | symmetries | image |
 |:-------------|:------------|:-----------|:------|
-| <b>vonNeumann</b> | `c,n,e,s,w : c'` | <b>none</b>, rotate2, rotate (<b>rotate4</b>), rotate\_reflect (<b>rotate4reflect</b>), <b>reflect_horizontal</b> (<b>reflect</b>), reflect\_vertical, <b>permute</b> | ![](http://timhutton.github.io/ruletablerepository/downloads/vonNeumann.PNG) |
-| <b>Moore</b> | `c,n,ne,e,se,s,sw,w,nw : c'` | <b>none</b>, rotate2, <b>rotate4</b>, <b>rotate8</b>, <b>rotate4reflect</b>, <b>rotate8reflect</b>, <b>reflect_horizontal</b> (<b>reflect</b>), reflect\_vertical, direction\_permutation, total\_permutation (<b>permute</b>) | ![](http://timhutton.github.io/ruletablerepository/downloads/moore.PNG) |
-| <b>hexagonal</b> (see HexagonalNeighborhood) | `c,n,e,se,s,w,nw : c` | <b>none</b>, <b>rotate2</b>, <b>rotate3</b>, <b>rotate6</b>, <b>rotate6reflect</b>, <b>permute</b> | ![](http://timhutton.github.io/ruletablerepository/downloads/hexagonal.PNG) |
-| <b>triangularVonNeumann<sup>**</sup></b> | `c,n1,n2,n3 : c'` | <b>none<sup>**</sup></b>, <b>rotate<sup>**</sup></b>, <b>rotate_reflect<sup>**</sup></b> (<b>permute<sup>**</sup></b>) | ![](http://timhutton.github.io/ruletablerepository/downloads/triangularVonNeumann.PNG) |
-| <b>triangularMoore<sup>**</sup></b> | `c,n1..n12 : c'` | <b>none<sup>**</sup></b>, <b>rotate<sup>**</sup></b>, <b>rotate_reflect<sup>**</sup></b>, layer\_permutation, total\_permutation (<b>permute<sup>**</sup></b>) | ![](http://timhutton.github.io/ruletablerepository/downloads/triangularMoore.PNG) |
+| <b>vonNeumann</b> | `c,n,e,s,w : c'` | <b>none</b>, rotate2, rotate (<b>rotate4</b>), rotate\_reflect (<b>rotate4reflect</b>), <b>reflect_horizontal</b> (<b>reflect</b>), reflect\_vertical, <b>permute</b> | ![](http://gollygang.github.io/ruletablerepository/downloads/vonNeumann.PNG) |
+| <b>Moore</b> | `c,n,ne,e,se,s,sw,w,nw : c'` | <b>none</b>, rotate2, <b>rotate4</b>, <b>rotate8</b>, <b>rotate4reflect</b>, <b>rotate8reflect</b>, <b>reflect_horizontal</b> (<b>reflect</b>), reflect\_vertical, direction\_permutation, total\_permutation (<b>permute</b>) | ![](http://gollygang.github.io/ruletablerepository/downloads/moore.PNG) |
+| <b>hexagonal</b> (see HexagonalNeighborhood) | `c,n,e,se,s,w,nw : c` | <b>none</b>, <b>rotate2</b>, <b>rotate3</b>, <b>rotate6</b>, <b>rotate6reflect</b>, <b>permute</b> | ![](http://gollygang.github.io/ruletablerepository/downloads/hexagonal.PNG) |
+| <b>triangularVonNeumann<sup>**</sup></b> | `c,n1,n2,n3 : c'` | <b>none<sup>**</sup></b>, <b>rotate<sup>**</sup></b>, <b>rotate_reflect<sup>**</sup></b> (<b>permute<sup>**</sup></b>) | ![](http://gollygang.github.io/ruletablerepository/downloads/triangularVonNeumann.PNG) |
+| <b>triangularMoore<sup>**</sup></b> | `c,n1..n12 : c'` | <b>none<sup>**</sup></b>, <b>rotate<sup>**</sup></b>, <b>rotate_reflect<sup>**</sup></b>, layer\_permutation, total\_permutation (<b>permute<sup>**</sup></b>) | ![](http://gollygang.github.io/ruletablerepository/downloads/triangularMoore.PNG) |
 
 <h2>Two-dimensional partitioning schemes</h2>
 
 | neighborhood | transitions | symmetries | image |
 |:-------------|:------------|:-----------|:------|
-| <b>Margolus<sup>**</sup></b> (see MargolusNeighborhood) | `a,b,c,d : a',b',c',d'` | <b>none<sup>**</sup></b>, rotate (<b>rotate4<sup>**</sup></b>), rotate\_reflect (<b>rotate4reflect<sup>**</sup></b>), <b>reflect_horizontal<sup>**</sup></b>, <b>reflect_vertical<sup>**</sup></b>, <b>permute<sup>**</sup></b> | ![](http://timhutton.github.io/ruletablerepository/downloads/Margolus.GIF) |
-| <b>square4_cyclic<sup>**</sup></b>, <b>square4_figure8h<sup>**</sup></b>, <b>square4_figure8v<sup>**</sup></b> (==square4\_reading\_order) (see MargolusNeighborhood) | `a,b,c,d : a',b',c',d'` | <b>none<sup>**</sup></b>, <b>rotate4<sup>**</sup></b>, <b>rotate4reflect<sup>**</sup></b>, <b>reflect_horizontal<sup>**</sup></b>, <b>reflect_vertical<sup>**</sup></b>, <b>permute<sup>**</sup></b> | ![](http://timhutton.github.io/ruletablerepository/downloads/Square4.GIF) |
-| square9\_reading\_order | `a,b,c,d,e,f,g,h,i : a',b',c',d',e',f',g',h',i'` | none, rotate, rotate\_reflect, reflect\_horizontal, reflect\_vertical, permutation | ![](http://timhutton.github.io/ruletablerepository/downloads/Square9.GIF) |
+| <b>Margolus<sup>**</sup></b> (see MargolusNeighborhood) | `a,b,c,d : a',b',c',d'` | <b>none<sup>**</sup></b>, rotate (<b>rotate4<sup>**</sup></b>), rotate\_reflect (<b>rotate4reflect<sup>**</sup></b>), <b>reflect_horizontal<sup>**</sup></b>, <b>reflect_vertical<sup>**</sup></b>, <b>permute<sup>**</sup></b> | ![](http://gollygang.github.io/ruletablerepository/downloads/Margolus.GIF) |
+| <b>square4_cyclic<sup>**</sup></b>, <b>square4_figure8h<sup>**</sup></b>, <b>square4_figure8v<sup>**</sup></b> (==square4\_reading\_order) (see MargolusNeighborhood) | `a,b,c,d : a',b',c',d'` | <b>none<sup>**</sup></b>, <b>rotate4<sup>**</sup></b>, <b>rotate4reflect<sup>**</sup></b>, <b>reflect_horizontal<sup>**</sup></b>, <b>reflect_vertical<sup>**</sup></b>, <b>permute<sup>**</sup></b> | ![](http://gollygang.github.io/ruletablerepository/downloads/Square4.GIF) |
+| square9\_reading\_order | `a,b,c,d,e,f,g,h,i : a',b',c',d',e',f',g',h',i'` | none, rotate, rotate\_reflect, reflect\_horizontal, reflect\_vertical, permutation | ![](http://gollygang.github.io/ruletablerepository/downloads/Square9.GIF) |
 
 <h2>One-dimensional neighborhoods and partitioning schemes</h2>
 
 | neighborhood | transitions | symmetries | image |
 |:-------------|:------------|:-----------|:------|
-| <b>oneDimensional</b> | `c,w,e : c'` | <b>none</b>, <b>reflect</b> (<b>permute</b>) | ![](http://timhutton.github.io/ruletablerepository/downloads/1dRadius1.PNG) |
-| oneDimensional\_radius2 | `c,w2,w,e,e2 : c'` | none, reflect, permutation? | ![](http://timhutton.github.io/ruletablerepository/downloads/1dRadius2.PNG) |
-| oneDimensional\_partition2 ([brick wall](http://cell-auto.com/neighbourhood/brickwall/index.html)) | `a,b : a',b'` | none, reflect | ![](http://timhutton.github.io/ruletablerepository/downloads/BrickWall.GIF) |
+| <b>oneDimensional</b> | `c,w,e : c'` | <b>none</b>, <b>reflect</b> (<b>permute</b>) | ![](http://gollygang.github.io/ruletablerepository/downloads/1dRadius1.PNG) |
+| oneDimensional\_radius2 | `c,w2,w,e,e2 : c'` | none, reflect, permutation? | ![](http://gollygang.github.io/ruletablerepository/downloads/1dRadius2.PNG) |
+| oneDimensional\_partition2 ([brick wall](http://cell-auto.com/neighbourhood/brickwall/index.html)) | `a,b : a',b'` | none, reflect | ![](http://gollygang.github.io/ruletablerepository/downloads/BrickWall.GIF) |
 
 <h2>Larger two-dimensional neighborhoods</h2>
 
 | neighborhood | transitions | symmetries | image |
 |:-------------|:------------|:-----------|:------|
-| vonNeumann\_radius2 | `c,n,e,s,w,N,E,S,W : c'` | none, rotate2, rotate4, rotate4reflect,  reflect\_horizontal, reflect\_vertical, layer\_permutation, total\_permuation | ![](http://timhutton.github.io/ruletablerepository/downloads/vonNeumannRadius2.PNG) |
-| diamond\_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,E,S,W : c'` | none, rotate2, rotate4, rotate4reflect,  reflect\_horizontal, reflect\_vertical, layer\_permutation, total\_permuation | ![](http://timhutton.github.io/ruletablerepository/downloads/diamondRadius2.PNG) |
-| star\_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,NE,E,SE,S,SW,W,NW : c'` | none, rotate2, rotate4, rotate4reflect,  reflect\_horizontal, reflect\_vertical, layer\_permutation, direction\_permutation, layer\_direction\_permutation, total\_permuation | ![](http://timhutton.github.io/ruletablerepository/downloads/starNeighborhood.PNG) |
-| disc\_radius2, or<br> circle_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,NNE,ENE,E,ESE,SSE,S,SSW,WSW,W, : c'` | none, rotate2, rotate4, rotate4reflect, reflect_horizontal, reflect_vertical, layer_permutation, total_permuation | ![](http://timhutton.github.io/ruletablerepository/downloads/intermediateRadius2.PNG) |
-| Moore_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,NNE,NE,ENE,E,ESE,SE,SSE,S,SSW,SW,WSW,W,WNW,NW,NNW : c'` | none, rotate2, rotate4, rotate8, rotate4reflect, rotate8reflect, reflect_horizontal, reflect_vertical, layer_permutation, total_permuation | ![](http://timhutton.github.io/ruletablerepository/downloads/mooreRadius2.PNG) |
+| vonNeumann\_radius2 | `c,n,e,s,w,N,E,S,W : c'` | none, rotate2, rotate4, rotate4reflect,  reflect\_horizontal, reflect\_vertical, layer\_permutation, total\_permuation | ![](http://gollygang.github.io/ruletablerepository/downloads/vonNeumannRadius2.PNG) |
+| diamond\_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,E,S,W : c'` | none, rotate2, rotate4, rotate4reflect,  reflect\_horizontal, reflect\_vertical, layer\_permutation, total\_permuation | ![](http://gollygang.github.io/ruletablerepository/downloads/diamondRadius2.PNG) |
+| star\_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,NE,E,SE,S,SW,W,NW : c'` | none, rotate2, rotate4, rotate4reflect,  reflect\_horizontal, reflect\_vertical, layer\_permutation, direction\_permutation, layer\_direction\_permutation, total\_permuation | ![](http://gollygang.github.io/ruletablerepository/downloads/starNeighborhood.PNG) |
+| disc\_radius2, or<br> circle_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,NNE,ENE,E,ESE,SSE,S,SSW,WSW,W, : c'` | none, rotate2, rotate4, rotate4reflect, reflect_horizontal, reflect_vertical, layer_permutation, total_permuation | ![](http://gollygang.github.io/ruletablerepository/downloads/intermediateRadius2.PNG) |
+| Moore_radius2 | `c,n,ne,e,se,s,sw,w,nw,N,NNE,NE,ENE,E,ESE,SE,SSE,S,SSW,SW,WSW,W,WNW,NW,NNW : c'` | none, rotate2, rotate4, rotate8, rotate4reflect, rotate8reflect, reflect_horizontal, reflect_vertical, layer_permutation, total_permuation | ![](http://gollygang.github.io/ruletablerepository/downloads/mooreRadius2.PNG) |
 
 <h2>Three-dimensional neighborhoods</h2>
 
 <table><thead><th> neighborhood </th><th> transitions </th><th> symmetries </th><th> image </th></thead><tbody>
-<tr><td> vonNeumann3D </td><td> <code>c,x+,x-,y+,y-,z+,z- : c'</code> </td><td> none, rotate, rotate_x, rotate_y, rotate_z, reflect_x, reflect_y, reflect_z, rotate24, rotate24reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/3dVonNeumann2.PNG"> </td></tr>
-<tr><td> Moore3D </td><td> <code>c,n1..n26 : c'</code> </td><td> none, rotate4, rotate8, rotate4_x, rotate4_y, rotate4_z, rotate8_x, rotate8_y, rotate8_z, reflect_x, reflect_y, reflect_z, rotate24, rotate24reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/3dMoore.PNG"> </td></tr>
-<tr><td> faceCentredCubic </td><td> <code>c,n1..n12 : c'</code> </td><td> none, rotate12, rotate24, rotate24reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/FCC.PNG"> </td></tr></tbody></table>
+<tr><td> vonNeumann3D </td><td> <code>c,x+,x-,y+,y-,z+,z- : c'</code> </td><td> none, rotate, rotate_x, rotate_y, rotate_z, reflect_x, reflect_y, reflect_z, rotate24, rotate24reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/3dVonNeumann2.PNG"> </td></tr>
+<tr><td> Moore3D </td><td> <code>c,n1..n26 : c'</code> </td><td> none, rotate4, rotate8, rotate4_x, rotate4_y, rotate4_z, rotate8_x, rotate8_y, rotate8_z, reflect_x, reflect_y, reflect_z, rotate24, rotate24reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/3dMoore.PNG"> </td></tr>
+<tr><td> faceCentredCubic </td><td> <code>c,n1..n12 : c'</code> </td><td> none, rotate12, rotate24, rotate24reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/FCC.PNG"> </td></tr></tbody></table>
 
 <h2>Exotic neighborhoods</h2>
 
 <table><thead><th> neighborhood </th><th> transitions </th><th> symmetries </th><th> image </th></thead><tbody>
-<tr><td> Penrose P3 tiling </td><td> <code>c,n1..n4 : c'</code> </td><td> permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/Penrose.PNG"> </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/Demitesseractic_honeycomb'>F4_lattice</a> </td><td> <code>c,n1..n16 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/F4lattice.PNG"> </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/Icositetrachoric_honeycomb'>D4_lattice</a> </td><td> <code>c,n1..n24 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/D4lattice.PNG"> </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/E8_lattice'>E8_lattice</a> </td><td> <code>c,n1..n240 : c'</code> </td><td> none, rotate348364800, rotate348364800reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/E8.PNG"> </td></tr>
-<tr><td> <a href='http://en.wikipedia.org/wiki/Leech_lattice'>Leech_lattice</a> </td><td> <code>c,n1..n196560 : c'</code> </td><td> none, rotate8315553613086720000, rotate8315553613086720000reflect, permutation </td><td> <img src="http://timhutton.github.io/ruletablerepository/downloads/leechLattice.PNG"> </td></tr></tbody></table>
+<tr><td> Penrose P3 tiling </td><td> <code>c,n1..n4 : c'</code> </td><td> permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/Penrose.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/Demitesseractic_honeycomb'>F4_lattice</a> </td><td> <code>c,n1..n16 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/F4lattice.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/Icositetrachoric_honeycomb'>D4_lattice</a> </td><td> <code>c,n1..n24 : c'</code> </td><td> none, rotate192, rotate192reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/D4lattice.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/E8_lattice'>E8_lattice</a> </td><td> <code>c,n1..n240 : c'</code> </td><td> none, rotate348364800, rotate348364800reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/E8.PNG"> </td></tr>
+<tr><td> <a href='http://en.wikipedia.org/wiki/Leech_lattice'>Leech_lattice</a> </td><td> <code>c,n1..n196560 : c'</code> </td><td> none, rotate8315553613086720000, rotate8315553613086720000reflect, permutation </td><td> <img src="http://gollygang.github.io/ruletablerepository/downloads/leechLattice.PNG"> </td></tr></tbody></table>
 
 Brian Prentice and others have done some work on CA that run on arbitrary tilings: <a href='http://linuxenvy.com/bprentice/TiledCA/TiledCA.html'>http://linuxenvy.com/bprentice/TiledCA/TiledCA.html</a>
 
