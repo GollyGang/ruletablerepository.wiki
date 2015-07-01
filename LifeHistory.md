@@ -25,4 +25,4 @@ into a regular two-state universe is fairly painful, because State 2
 or 4 cells are automatically reduced to State 1 (instead of State 0).
 In these cases, the conversion scripts should be used.
 
-Python and Perl scripts included in the [LifeHistory archive file](http://timhutton.github.io/ruletablerepository/downloads/LifeHistoryRules.zip) make it easy to switch back and forth in Golly 2.0 between LifeHistory and standard two-state Life, even while a pattern is generating.  See the included readme.txt for more details.
+Python and Perl scripts included in the [LifeHistory archive file](http://gollygang.github.io/ruletablerepository/downloads/LifeHistoryRules.zip) make it easy to switch back and forth in Golly 2.0 between LifeHistory and standard two-state Life, even while a pattern is generating.  See the included readme.txt for more details.
