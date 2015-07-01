@@ -1,6 +1,6 @@
 # Introduction #
 
-There are 450 unique unresolved 2-state 2-color turmites left. This is a subpage of EdPeggsBusyBeaverTurmiteChallenge.
+There are 450 unique unresolved 2-state 2-color turmites left. This is a subpage of [EdPeggsBusyBeaverTurmiteChallenge](EdPeggsBusyBeaverTurmiteChallenge).
 
 I simulated all 2<sup>16</sup>=65,536 rules of the 2s2c turmites and noted below how much of each type resolved at regular iteration steps (powers of 10).
 
@@ -20,7 +20,7 @@ Notes:<br>
 <ul><li><b>0 and 10</b><sup>3</sup> iterations:<b>For some classes, it's unfeasible for me to check how much are unique.<br>
 </li><li></b>2, 3, 4:<b>A Unary highway looks similar to a Classic highway, except that the turmite travels back to the start every time it grows.</b><br>
 </li><li><b>15, 16:</b> This includes rotated squares (and diamonds), but not the parallelograms.<br>
-</li><li><b>16:</b> The growth ratio is asymptotic and limits to: c・iter<sup>2/3</sup>.<br>
+</li><li><b>16:</b> The growth ratio is asymptotic and limits to: c·iter<sup>2/3</sup>.<br>
 </li><li><b>10</b><sup>10</sup> and up:<b>Incomplete numbers. See description above.</li></ul></b>
 
 <h2>Interesting rules</h2>
