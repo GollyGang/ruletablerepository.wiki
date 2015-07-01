@@ -1,6 +1,6 @@
 # Introduction #
 
-There are 612 unresolved 1-state 5-color turmites listed below.  This is a subpage of EdPeggsBusyBeaverTurmiteChallenge.
+There are 612 unresolved 1-state 5-color turmites listed below.  This is a subpage of [EdPeggsBusyBeaverTurmiteChallenge](EdPeggsBusyBeaverTurmiteChallenge).
 
 # Details #
 
