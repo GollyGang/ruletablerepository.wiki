@@ -1,12 +1,12 @@
 ## Introduction ##
 
-Codd's 1968 [book](http://www.addebook.com/it/uncategorized/cellular-automata_5471.html) describes his design for a self-replicating computer in an 8-state CA. This page contains a summary of that design, as recently [implemented](http://timhutton.github.io/ruletablerepository/downloads/Codd-self-rep.zip). You can read a more detailed description in Tim Hutton's [paper](http://www.sq3.org.uk/papers/Hutton_CoddsSelfReplicatingComputer_2010.pdf).
+Codd's 1968 [book](http://www.addebook.com/it/uncategorized/cellular-automata_5471.html) describes his design for a self-replicating computer in an 8-state CA. This page contains a summary of that design, as recently [implemented](http://gollygang.github.io/ruletablerepository/downloads/Codd-self-rep.zip). You can read a more detailed description in Tim Hutton's [paper](http://www.sq3.org.uk/papers/Hutton_CoddsSelfReplicatingComputer_2010.pdf).
 
 
 
 ## Overview ##
 
-![http://timhutton.github.io/ruletablerepository/downloads/Codd_overview.png](http://timhutton.github.io/ruletablerepository/downloads/Codd_overview.png)
+![http://gollygang.github.io/ruletablerepository/downloads/Codd_overview.png](http://gollygang.github.io/ruletablerepository/downloads/Codd_overview.png)
 
 The above image shows an overview of the components in Codd's machine. Letters beside wires indicate where those wires are gated. After initialization from the injection receiver, the periodic emitter sends regular pulses to the echo discriminator and other controls. These pulses are normally blocked since the gates (A, B, C, D, K, M, P, E, F, H, g<sub>i</sub>, t<sub>i</sub>, u<sub>i</sub>, and v<sub>i</sub>) are all closed. The control section directs the opening and closing of these gates (along wires not shown), allowing pulses from the periodic emitter to travel through various parts as required: to send commands and sense requests to the tapes, for example, and wait for responses. The echo that returns from the tapes is passed into the echo discriminator that sends a pulse down "0" or "1" depending on the echo's type. These echos can be stored in the 4-bit decoder, if one of u0-u3 or v0-v3 is open. If H is open, the echos can also toggle one of the two 'echo storage' gates leading to control inputs p<sub>i</sub> and q<sub>i</sub> that are shown as hollow arrowheads. Every echo also generates an echo receipt. The echo switch simply ensures that signals from the coder head towards the tapes, while signals from the tapes head towards the echo discriminator.
 
