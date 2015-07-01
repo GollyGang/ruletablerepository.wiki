@@ -74,7 +74,7 @@ Detailed results and credits are listed below.<br>
 <br>
 <h3>Searching for new champions</h3>
 
-To find busy beavers you'll need a search program. Here's the one I was using to find some the results listed below: <a href='https://github.com/timhutton/terminatingturmites</a>
+To find busy beavers you'll need a search program. Here's the one I was using to find some the results listed below: <a href='https://github.com/gollygang/terminatingturmites</a>
 
 For other programs, the wikipedia page on busy beavers will guide you.<br>
 <br>
@@ -120,7 +120,7 @@ For other programs, the wikipedia page on busy beavers will guide you.<br>
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 82<br><br><code>{{{1,1,1},{0,1,0}},{{1,4,0},{0,1,2}},{{1,1,0},{1,0,0}}}</code> </td><td> 9<br><br>(same one) </td><td> If better machines exist then they take more than 1,000 steps or move more than 50 squares from the starting position. Steps: TJH March 2010. Sigma: Allen H. Brady, unpublished. </td></tr>
-<tr><td> <b>2D</b> </td><td> 21,790<br><br><code>{{{1,2,1},{1,1,0}},{{1,2,1},{1,2,2}},{{1,0,0},{1,1,0}}}</code><br><br><img src="http://timhutton.github.io/ruletablerepository/downloads/RBB32.PNG"> </td><td> 2,793<br><br>(same one) </td><td> If it is not the best, the best will take more than 200,000 steps or move more than 1,000 squares from the starting position. TJH March 2010. </td></tr>
+<tr><td> <b>2D</b> </td><td> 21,790<br><br><code>{{{1,2,1},{1,1,0}},{{1,2,1},{1,2,2}},{{1,0,0},{1,1,0}}}</code><br><br><img src="http://gollygang.github.io/ruletablerepository/downloads/RBB32.PNG"> </td><td> 2,793<br><br>(same one) </td><td> If it is not the best, the best will take more than 200,000 steps or move more than 1,000 squares from the starting position. TJH March 2010. </td></tr>
 <tr><td> <b>3D</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <hr />
@@ -141,7 +141,7 @@ Universal computation becomes possible for 1D Turing machines, as demonstrated b
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 233<br><br><code>{{{1,4,1},{0,1,0},{2,1,0}},{{2,1,0},{1,0,0},{1,1,0}}}</code> </td><td> 19<br><br>(same one) </td><td> If better machines exist then they take more than 10,000 steps or move more than 100 squares from the starting position. TJH March 2010. </td></tr>
-<tr><td> <b>2D</b> </td><td> 69,106<br><br><code>{{{1,2,0},{2,4,1},{2,1,0}},{{1,0,0},{2,2,0},{2,1,1}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/BB_rel_2s_3c_69106steps_5060cells.png' /> </td><td> 5,060<br><br>(same one)</td><td> If better machines exist then they take more than 200,000 steps or move more than 200 squares from the starting position. TJH April 2010. </td></tr>
+<tr><td> <b>2D</b> </td><td> 69,106<br><br><code>{{{1,2,0},{2,4,1},{2,1,0}},{{1,0,0},{2,2,0},{2,1,1}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/BB_rel_2s_3c_69106steps_5060cells.png' /> </td><td> 5,060<br><br>(same one)</td><td> If better machines exist then they take more than 200,000 steps or move more than 200 squares from the starting position. TJH April 2010. </td></tr>
 <tr><td> <b>3D+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <hr />
@@ -152,7 +152,7 @@ Universal computation becomes possible for 1D Turing machines, as demonstrated b
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 107<br><br><code>{{{1,'E',1},{1,'W',1}},{{1,'W',0},{0,'W',2}},{{1,'',0},{1,'W',3}},{{1,'E',3},{0,'E',0}}}</code> </td><td> 13<br><br>(same one) </td></tr>
-<tr><td> <b>2D</b> </td><td> 4,632<br><br><code>{{{1,'E',1},{0,'S',1}},{{1,'N',3},{1,'E',2}},{{0,'W',0},{1,'N',2}},{{1,'W',0},{0,'',0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/BB_abs_4s_2c_4632steps.png' /> </td><td> 244<br><br><code>{{{1,'E',1},{0,'W',0}},{{1,'W',3},{1,'S',0}},{{1,'S',0},{1,'',0}},{{1,'W',2},{1,'N',3}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/BB_abs_4s_2c_244nonzerocells.png' /> </td><td> If better machines exist then they take more than 100,000 steps or move more than 200 squares from the starting position. TJH March 2010. </td></tr>
+<tr><td> <b>2D</b> </td><td> 4,632<br><br><code>{{{1,'E',1},{0,'S',1}},{{1,'N',3},{1,'E',2}},{{0,'W',0},{1,'N',2}},{{1,'W',0},{0,'',0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/BB_abs_4s_2c_4632steps.png' /> </td><td> 244<br><br><code>{{{1,'E',1},{0,'W',0}},{{1,'W',3},{1,'S',0}},{{1,'S',0},{1,'',0}},{{1,'W',2},{1,'N',3}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/BB_abs_4s_2c_244nonzerocells.png' /> </td><td> If better machines exist then they take more than 100,000 steps or move more than 200 squares from the starting position. TJH March 2010. </td></tr>
 <tr><td> <b>3D+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <b>Relative movement</b>
@@ -226,9 +226,9 @@ On a 2D grid of triangular cells, it doesn't make sense to talk about absolute-m
 Each triple is {A,B,C} where A is the new color to write: [0,n_colors), B is the direction to turn: {0=halt, 1=left, 2=right, 4=u-turn}, C is the new state to adopt: [0,n_states). For example, the triple <code>{1,2,3}</code> means: print a '1', turn right, and adopt state 3.<br>
 <br>
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
-<tr><td> <b>2-state 2-color</b> </td><td> 171<br><br><code>{{{1,2,1},{1,0,0}},{{0,1,1},{1,4,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/TriTurmite2s2c_171steps_27cells.png' /> </td><td> 39<br><br><code>{{{1,2,0},{0,2,1}},{{1,0,0},{1,1,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/TriTurmite2s2c_134steps_39cells.png' /> </td><td> Allen H. Brady's results from the paper, confirmed. If better machines exist then they take more than 100,000 steps or move more than 1,000 squares from the starting position. </td></tr>
-<tr><td> <b>3-state 2-color</b> </td><td> 4,499<br><br><code>{{{1,2,1},{0,1,1}},{{1,1,2},{1,2,0}},{{0,4,1},{1,0,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/TriTurmite3s2c_4499steps_298cells.png' /> </td><td> 1,611<br><br><code>{{{1,2,1},{1,2,0}},{{1,1,1},{1,1,2}},{{1,0,0},{0,1,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/TriTurmite3s2c_3633steps_1611cells.png' /> </td><td> If better machines exist then they take more than 100,000 steps or move more than 200 squares from the starting position. TJH May 2010. </td></tr>
-<tr><td> <b>2-state 3-color</b> </td><td> 19,829<br><br><code>{{{1,2,1},{2,2,1},{1,0,0}},{{1,2,0},{0,1,1},{0,1,1}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/TriTurmite2s3c_19829steps_635cells.png' /> </td><td> 1,015<br><br><code>{{{1,2,1},{0,2,0},{1,4,1}},{{2,2,0},{1,0,0},{0,1,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/TriTurmite2s3c_4653steps_1015cells.png' /> </td><td> If better machines exist then they take more than 100,000 steps or move more than 200 squares from the starting position. TJH May 2010. </td></tr>
+<tr><td> <b>2-state 2-color</b> </td><td> 171<br><br><code>{{{1,2,1},{1,0,0}},{{0,1,1},{1,4,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/TriTurmite2s2c_171steps_27cells.png' /> </td><td> 39<br><br><code>{{{1,2,0},{0,2,1}},{{1,0,0},{1,1,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/TriTurmite2s2c_134steps_39cells.png' /> </td><td> Allen H. Brady's results from the paper, confirmed. If better machines exist then they take more than 100,000 steps or move more than 1,000 squares from the starting position. </td></tr>
+<tr><td> <b>3-state 2-color</b> </td><td> 4,499<br><br><code>{{{1,2,1},{0,1,1}},{{1,1,2},{1,2,0}},{{0,4,1},{1,0,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/TriTurmite3s2c_4499steps_298cells.png' /> </td><td> 1,611<br><br><code>{{{1,2,1},{1,2,0}},{{1,1,1},{1,1,2}},{{1,0,0},{0,1,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/TriTurmite3s2c_3633steps_1611cells.png' /> </td><td> If better machines exist then they take more than 100,000 steps or move more than 200 squares from the starting position. TJH May 2010. </td></tr>
+<tr><td> <b>2-state 3-color</b> </td><td> 19,829<br><br><code>{{{1,2,1},{2,2,1},{1,0,0}},{{1,2,0},{0,1,1},{0,1,1}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/TriTurmite2s3c_19829steps_635cells.png' /> </td><td> 1,015<br><br><code>{{{1,2,1},{0,2,0},{1,4,1}},{{2,2,0},{1,0,0},{0,1,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/TriTurmite2s3c_4653steps_1015cells.png' /> </td><td> If better machines exist then they take more than 100,000 steps or move more than 200 squares from the starting position. TJH May 2010. </td></tr>
 <tr><td> <b>+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 Golly 2.2 has a script <code>TriTurmite-gen.py</code> for generating CA for these turmites.<br>
@@ -254,9 +254,9 @@ Note that absolute-movement hexagonal-celled Turing machines can simulate any sq
 Extending our convention: 0=halt, 1=no turn, 2=left, 4=right, 8=back-left, 16=back-right, 32=u-turn. Golly 2.2 has a script <code>HexTurmite-gen.py</code> for generating CA for these turmites.<br>
 <br>
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
-<tr><td> <b>2-state 2-color</b> </td><td> 54<br><br><code>{{{1,16,1},{1,0,0}},{{1,16,0},{1,1,1}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/HexTurmite2s2c_54steps_24cells.png' /> </td><td> 24<br><br>(same one) </td><td> If better machines exist then they take more than 100,000 steps or move more than 50 squares from the starting position. TJH May 2010. </td></tr>
-<tr><td> <b>3-state 2-color</b> </td><td> 57,867<br><br><code>{{{1,16,0},{1,8,1}},{{1,8,2},{1,16,0}},{{1,0,0},{0,1,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/HexTurmite3s2c_57867steps_1654cells.png' /> </td><td> 1,654<br><br>(same one) </td><td> If better machines exist then they take more than 500,000 steps or move more than 50 squares from the starting position. TJH May 2010. </td></tr>
-<tr><td> <b>2-state 3-color</b> </td><td> 44,438<br><br><code>{{{0,16,1},{2,16,1},{1,0,0}},{{1,1,0},{1,8,1},{1,1,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/HexTurmite2s3c_44438steps_1731cells.png' /> </td><td> 2,893<br><br><code>{{{1,16,1},{1,1,0},{1,8,0}},{{1,16,0},{2,8,0},{1,0,0}}}</code><br><br><img src='http://timhutton.github.io/ruletablerepository/downloads/HexTurmite2s3c_17020steps_2893cells.png' /> </td><td>  If better machines exist then they take more than 500,000 steps or move more than 50 squares from the starting position. TJH May 2010. </td></tr>
+<tr><td> <b>2-state 2-color</b> </td><td> 54<br><br><code>{{{1,16,1},{1,0,0}},{{1,16,0},{1,1,1}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/HexTurmite2s2c_54steps_24cells.png' /> </td><td> 24<br><br>(same one) </td><td> If better machines exist then they take more than 100,000 steps or move more than 50 squares from the starting position. TJH May 2010. </td></tr>
+<tr><td> <b>3-state 2-color</b> </td><td> 57,867<br><br><code>{{{1,16,0},{1,8,1}},{{1,8,2},{1,16,0}},{{1,0,0},{0,1,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/HexTurmite3s2c_57867steps_1654cells.png' /> </td><td> 1,654<br><br>(same one) </td><td> If better machines exist then they take more than 500,000 steps or move more than 50 squares from the starting position. TJH May 2010. </td></tr>
+<tr><td> <b>2-state 3-color</b> </td><td> 44,438<br><br><code>{{{0,16,1},{2,16,1},{1,0,0}},{{1,1,0},{1,8,1},{1,1,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/HexTurmite2s3c_44438steps_1731cells.png' /> </td><td> 2,893<br><br><code>{{{1,16,1},{1,1,0},{1,8,0}},{{1,16,0},{2,8,0},{1,0,0}}}</code><br><br><img src='http://gollygang.github.io/ruletablerepository/downloads/HexTurmite2s3c_17020steps_2893cells.png' /> </td><td>  If better machines exist then they take more than 500,000 steps or move more than 50 squares from the starting position. TJH May 2010. </td></tr>
 <tr><td> <b>+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 The 2-state 2-color results (54, 24) are significantly smaller than the square-grid (121, 37) and triangular-grid (171, 39) results, which is perhaps surprising since there are more ways for the turmites to turn (6 as opposed to 4 or 3). But then again they can only make 3 turns so maybe it's like the 3D case (above) - they don't have enough moves to take advantage of the grid. But the 3-state 2-color steps result (S=57,867) is far ahead of the square-grid (S=21,790) and triangular-grid result (S=4,499).<br>
@@ -307,7 +307,7 @@ Langton's Ant: 9,977 steps before making a highway.<br>
 <br>
 <b>2-state 2-color relative movement:</b><br>
 <code>{{{1,2,1},{0,8,1}},{{1,8,1},{0,1,0}}} </code> <br> 8,362,028,000 (+1000) steps before making a highway. (Mark Jeronimus) This rule is a slightly modified version of a rule by Georgi Gochev.<br>
-<a href='http://timhutton.github.io/ruletablerepository/downloads/t22r121081181010.png'><img src='http://timhutton.github.io/ruletablerepository/downloads/t22r121081181010_small.png' /></a>
+<a href='http://gollygang.github.io/ruletablerepository/downloads/t22r121081181010.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t22r121081181010_small.png' /></a>
 
 <b>3-state 2-color absolute movement:</b><br>
 <code>{{{0,'S',1},{1,'W',1}},{{1,'E',2},{1,'S',2}},{{1,'W',0},{0,'N',0}}}</code> <br>
@@ -336,7 +336,7 @@ This pattern expands at a logarithmic rate, and behaves quite unusually:<br>
 
 This pattern grows extremely slowly, so is perhaps doing some form of counting, but appears random. Here's an animation of the states progressing from 1E9 timesteps up to 100E9 timesteps (100 frames, each 1 billion timesteps):<br>
 
-<img src='http://timhutton.github.io/ruletablerepository/downloads/AlienCounter.gif' />
+<img src='http://gollygang.github.io/ruletablerepository/downloads/AlienCounter.gif' />
 
 This resembles a form of binary counter. However, it is not performing traditional binary counting, as long strings of '1' symbols are replaced with alternating '1's and '0's, instead of solid '0's. If the counter didn't produce extra lines, and just worked in one dimension, it would count like so:<br>
 <br>
