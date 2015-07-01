@@ -5,7 +5,7 @@ Renato Nobili extended von Neumann's 29-state CA to allow easier crossing of wir
 
 **Rule Table:** [Nobili32.table](http://www.sq3.org.uk/files/Nobili32.table)
 
-![](http://timhutton.github.io/ruletablerepository/downloads/nobili32-big.PNG)
+![](http://gollygang.github.io/ruletablerepository/downloads/nobili32-big.PNG)
 
 # Details #
 
@@ -33,4 +33,4 @@ Buckley's two designs, codon5-auto-retract and codon4-auto-retract, compromise b
 | [codon4-auto-retract.rle](http://golly.cvs.sourceforge.net/viewvc/*checkout*/golly/golly/src/Patterns/JvN/codon4-auto-retract.rle) | A modification of the above replicator, which uses a four-bit instead of five-bit code. | William R. Buckley |
 | [N-compressed-replicator.rle](http://golly.cvs.sourceforge.net/viewvc/*checkout*/golly/golly/src/Patterns/JvN/N-compressed-replicator.rle) | A replicator that uses run-length encoding to reduce the size of the tape. | Renato Nobili |
 | [NP-replicator.rle.gz](http://golly.cvs.sourceforge.net/viewvc/*checkout*/golly/golly/src/Patterns/JvN/NP-replicator.rle.gz) | The very first replicator that conforms to von Neumann's design specifications. Due to an oversight when designing the machine, the tape had to be 'bodged' so that it could replicate successfully. This involved merging the corpus and tape of the replicator. | Renato Nobili, Umberto Pesavento |
-| [linear-constructor.zip](http://ruletablerepository.googlecode.com/files/linear-constructor.zip) | The fastest replicator in the rule, which takes 2.08 million generations to replicate. | Adam P. Goucher |
+| [linear-constructor.zip](http://gollygang.github.io/ruletablerepository/downloads/linear-constructor.zip) | The fastest replicator in the rule, which takes 2.08 million generations to replicate. | Adam P. Goucher |
