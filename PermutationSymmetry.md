@@ -1,4 +1,4 @@
-The permute symmetry has been supported in Golly since version 2.2, both directly (for the vonNeumann, Moore, hexagonal and oneDimensional neighborhoods) and via [Scripts/Python/RuleTableToTree.py](http://golly.cvs.sourceforge.net/viewvc/golly/golly/src/Scripts/Python/Rule-Generators/RuleTableToTree.py?view=markup) for all the [others](https://code.google.com/p/ruletablerepository/wiki/RoadMap).
+The permute symmetry has been supported in Golly since version 2.2, both directly (for the vonNeumann, Moore, hexagonal and oneDimensional neighborhoods) and via [Scripts/Python/RuleTableToTree.py](http://golly.cvs.sourceforge.net/viewvc/golly/golly/src/Scripts/Python/Rule-Generators/RuleTableToTree.py?view=markup) for all the [others](RoadMap).
 
 # Use: #
 
