@@ -82,7 +82,9 @@ Turmites (2-state 2-color) that last more than a billion steps, or that have int
 
 <h3>Resolved 2-state 3-color relative movement turmites</h3>
 
-<table><thead><th> <code>{{{1,1,1}, {0,8,1}, {1,1,0}}, {{2,8,0}, {1,1,0}, {1,1,1}}}</code> </th><th> Diagonal highway at 1.9*10^61 steps<br>(19 333 473 344 990 976 752<br>614 231 423 479 612 677 954<br>364 906 857 285 205 055 952)<br>by Georgi Gochev</th><th>  <img src='http://www.mathpuzzle.com/{{{1,1,1}, {0,8,1}, {1,1,0}}, {{2,8,0}, {1,1,0}, {1,1,1}}}.jpg' /></th></thead><tbody></tbody></table>
+|  code | outcome | image |
+|:------|:--------|:-----:|
+| <code>{{{1,1,1}, {0,8,1}, {1,1,0}}, {{2,8,0}, {1,1,0}, {1,1,1}}}</code> | Diagonal highway at 1.9*10^61 steps<br>(19 333 473 344 990 976 752<br>614 231 423 479 612 677 954<br>364 906 857 285 205 055 952)<br>by Georgi Gochev | <img src='http://www.mathpuzzle.com/{{{1,1,1},{0,8,1},{1,1,0}},{{2,8,0},{1,1,0},{1,1,1}}}.jpg' /> |
 
 <h3>Langton's Ant Series</h3>
 Does anyone understand why these work? Can someone calculate numbers for more in the series?<br>
