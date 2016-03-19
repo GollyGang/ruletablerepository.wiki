@@ -31,14 +31,15 @@ Some interesting rules to try or to study:<br>
 <tr><td> t22r021021120181 </td><td> Unresolved </td><td> Slowest growing two-dimensional rule. </td></tr>
 <tr><td> t22r041110141010 </td><td> Unresolved </td><td> One-dimensional chaos, 1-wide. |Slowest growing rule overall. </td></tr>
 <tr><td> t22r111120141080 </td><td> Unresolved </td><td> Chaotic thick spiral with high visits-count spots. </td></tr>
-<tr><td> t22r120081180041 </td><td> Resolved </td><td> Highest period highway. </td></tr>
+<tr><td> t22r120081180041 </td><td> Resolved </td><td> Period-41407 highway. </td></tr>
 <tr><td> t22r120081180111 </td><td> Resolved </td><td> Asymetrically growing double unary highway. One side grows twice as fast. </td></tr>
 <tr><td> t22r120111120080 </td><td> Resolved </td><td> Most complex 'stuck'-pattern so far. </td></tr>
 <tr><td> t22r120141011020<br>A different one:<br>t22r111041120180 </td><td> Unresolved </td><td> Spiral with embedded wedges, slightly chaotical. </td></tr>
+<tr><td> t22r121041110080 </td><td> Resolved </td><td> Highest ratio of highway period vs. iteration at which highway starts: preperiod 4180, period 12626. </td></tr>
 <tr><td> t22r121081120011<br>A different one:<br>t22r121181120011 </td><td> Unresolved </td><td> Two binary counters that interfere with each other to create one-dimensional chaos. </td></tr>
 <tr><td> t22r121110140080<br>A smaller one:<br>t22r141021180111 </td><td> Resolved </td><td> Double highway which aren't co-linear. </td></tr>
 <tr><td> t22r121181110040 </td><td> Unresolved </td><td> Spiral with chaotic highways internally. </td></tr>
-<tr><td> t22r140111121040 </td><td> Resolved </td><td> Highest ratio of highway period vs. iteration at which highway starts. </td></tr></tbody></table>
+<tr><td> t22r140111121040 </td><td> Resolved </td><td> High ratio of highway period vs. iteration at which highway starts: preperiod 25764, period 53076. </td></tr></tbody></table>
 
 <h2>Unresolved rules</h2>
 
@@ -498,3 +499,39 @@ t22r141110120111 gens 10000000000 area 27600368 maxVisits 1439 colors 0.00% 100.
 t22r141111110021 gens 10000000000 area 27827005 maxVisits 1401 colors 50.01% 49.99%<br>
 t22r141111120010 gens 10000000000 area 13166132 maxVisits 4268 colors 16.65% 83.35%<br>
 t22r141121120081 gens 10000000000 area 25787169 maxVisits 2358 colors 57.33% 42.67%<br>
+
+<h2>Rules that resolve between 10<sup>10</sup> and 10<sup>11</sup> generations</h2>
+
+The above 418 turmites are all unresolved at 100 billion generations with the following exceptions.<br>
+<br>
+t22r041121181080 {{{0,4,1},{1,2,1}},{{1,8,1},{0,8,0}}}, a little before generation 18935171113, started growing two highways that overlap each other, one twice as fast as the other.<br>
+<br>
+Each of the following grows one classical highway. The highway's saltus is (x, y) if the turmite is started off facing the direction (1, 0).<br>
+<br>
+<style>
+#rftable td {text-align:right;}
+</style>
+<table id="rftable">
+<tr><th>Ed Pegg's format</th><th>Golly format</th><th>preperiod</th><th>period</th><th>x</th><th>y</th></tr>
+<tr><td>t22r011121141080</td><td>{{{0,1,1},{1,2,1}},{{1,4,1},{0,8,0}}}</td><td>30831904490</td><td>460</td><td>-2</td><td>6</td></tr>
+<tr><td>t22r011140121040</td><td>{{{0,1,1},{1,4,0}},{{1,2,1},{0,4,0}}}</td><td>65228766584</td><td>996</td><td>1</td><td>3</td></tr>
+<tr><td>t22r021041181180</td><td>{{{0,2,1},{0,4,1}},{{1,8,1},{1,8,0}}}</td><td>50373754606</td><td>156</td><td>3</td><td>1</td></tr>
+<tr><td>t22r021110181040</td><td>{{{0,2,1},{1,1,0}},{{1,8,1},{0,4,0}}}</td><td>13995746639</td><td>2079</td><td>-14</td><td>7</td></tr>
+<tr><td>t22r111010141120</td><td>{{{1,1,1},{0,1,0}},{{1,4,1},{1,2,0}}}</td><td>13933845898</td><td>124</td><td>3</td><td>1</td></tr>
+<tr><td>t22r111020120180</td><td>{{{1,1,1},{0,2,0}},{{1,2,0},{1,8,0}}}</td><td>19400204957</td><td>219</td><td>1</td><td>4</td></tr>
+<tr><td>t22r111021140180</td><td>{{{1,1,1},{0,2,1}},{{1,4,0},{1,8,0}}}</td><td>60509241625</td><td>628</td><td>-2</td><td>-6</td></tr>
+<tr><td>t22r111041120021</td><td>{{{1,1,1},{0,4,1}},{{1,2,0},{0,2,1}}}</td><td>59973595511</td><td>782</td><td>4</td><td>4</td></tr>
+<tr><td>t22r120011121080</td><td>{{{1,2,0},{0,1,1}},{{1,2,1},{0,8,0}}}</td><td>18792507028</td><td>121</td><td>-3</td><td>0</td></tr>
+<tr><td>t22r120011180110</td><td>{{{1,2,0},{0,1,1}},{{1,8,0},{1,1,0}}}</td><td>86643889509</td><td>80</td><td>0</td><td>2</td></tr>
+<tr><td>t22r120011180120</td><td>{{{1,2,0},{0,1,1}},{{1,8,0},{1,2,0}}}</td><td>11313247646</td><td>167</td><td>2</td><td>3</td></tr>
+<tr><td>t22r120141041020</td><td>{{{1,2,0},{1,4,1}},{{0,4,1},{0,2,0}}}</td><td>27856789192</td><td>1564</td><td>0</td><td>-4</td></tr>
+<tr><td>t22r120141120021</td><td>{{{1,2,0},{1,4,1}},{{1,2,0},{0,2,1}}}</td><td>20211578357</td><td>1148</td><td>0</td><td>-4</td></tr>
+<tr><td>t22r120181120081</td><td>{{{1,2,0},{1,8,1}},{{1,2,0},{0,8,1}}}</td><td>41943068276</td><td>136</td><td>2</td><td>0</td></tr>
+<tr><td>t22r120181140021</td><td>{{{1,2,0},{1,8,1}},{{1,4,0},{0,2,1}}}</td><td>95327454047</td><td>1198</td><td>-6</td><td>-4</td></tr>
+<tr><td>t22r121020081120</td><td>{{{1,2,1},{0,2,0}},{{0,8,1},{1,2,0}}}</td><td>19019076641</td><td>376</td><td>2</td><td>-2</td></tr>
+<tr><td>t22r121020110040</td><td>{{{1,2,1},{0,2,0}},{{1,1,0},{0,4,0}}}</td><td>19181173495</td><td>782</td><td>-4</td><td>4</td></tr>
+<tr><td>t22r121121140021</td><td>{{{1,2,1},{1,2,1}},{{1,4,0},{0,2,1}}}</td><td>14942659806</td><td>5510</td><td>-4</td><td>16</td></tr>
+<tr><td>t22r140011121110</td><td>{{{1,4,0},{0,1,1}},{{1,2,1},{1,1,0}}}</td><td>23609857266</td><td>90</td><td>2</td><td>0</td></tr>
+<tr><td>t22r141020120081</td><td>{{{1,4,1},{0,2,0}},{{1,2,0},{0,8,1}}}</td><td>47478067494</td><td>2003</td><td>-11</td><td>0</td></tr>
+<tr><td>t22r141021120010</td><td>{{{1,4,1},{0,2,1}},{{1,2,0},{0,1,0}}}</td><td>27489151368</td><td>808</td><td>4</td><td>4</td></tr>
+</table>
