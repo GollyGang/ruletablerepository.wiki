@@ -6,7 +6,7 @@ What turmite runs the longest before becoming predictable?
 
 |        | 2-color|3-color|4-color|5-color|6-color|
 |:-------|:-------|:------|:------|:------|:------|
-|1-state| 9,977 steps<br><code>{{{1,2,0}, {0,8,0}}}</code><br>Langton's Ant | 67,620,060 +10 steps<br><code>{{{1,2,0}, {2,1,0}, {0,4,0}}}</code><br>Hutton/Pegg<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved</a> | ~6,650,200,000 steps<br><code>{{{1,4,0}, {2,2,0}, {3,8,0}, {0,8,0}}}</code><br>Georgi Gochev<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>94 unresolved</a> | ~217,782,000,000 steps<br><code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code><br>Ed Pegg Jr<br> <a href='UnresolvedTurmites1States5Colors'>612 unresolved</a> | ??? |
+|1-state| 9,977 steps<br><code>{{{1,2,0}, {0,8,0}}}</code><br>Langton's Ant | 67,620,060 +10 steps<br><code>{{{1,2,0}, {2,1,0}, {0,4,0}}}</code><br>Hutton/Pegg<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved</a> | 96,557,145,085 steps<br><code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code><br>Rosie Fay<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>91 unresolved</a> | ~217,782,000,000 steps<br><code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code><br>Ed Pegg Jr<br> <a href='UnresolvedTurmites1States5Colors'>612 unresolved</a> | ??? |
 |2-state| 9,533,133,147,000 +2,000 steps<br><code>{{{0,1,1}, {0,4,0}}</code>,<br><code>{{1,4,0}, {1,2,1}}}</code><br>Mark Jeronimus<br><a href='UnresolvedTurmites2States2Colors'>570 unresolved</a> | 1.9*10^61 steps<br><code>{{{1,1,1}, {0,8,1}, {1,1,0}}</code>,<br><code>{{2,8,0}, {1,1,0}, {1,1,1}}}</code><br>Georgi Gochev | ??? | ??? |  ??? |
 |3-state| ??? |  ??? | ??? |  ??? |  ??? |
 |4-state| ??? |  ??? |  ??? | ??? |  ??? |
@@ -25,7 +25,7 @@ Turmites (1-state 3-color) that last more than 2 million steps. There are <a hre
 
 <h3>Resolved 1-state 4-color relative movement turmites</h3>
 
-Turmites (1-state 4-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>94 unresolved 1s4c turmites</a>.<br>
+Turmites (1-state 4-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>91 unresolved 1s4c turmites</a>.<br>
 
 | code | outcome | image |
 |:-----|:--------|:-----:|
@@ -36,8 +36,10 @@ Turmites (1-state 4-color) that last more than a billion steps, or that have int
 | <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {0,8,0}}}</code> | Highway at 1,589,104,000 +1,000 | <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120240340080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120240340080_small.png' /></a> |
 | <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {0,2,0}}}</code> | Highway at 1,468,709,000 +1000<br>by Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r140220380020.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r140220380020_small.png' /></a>  |
 | <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {0,1,0}}}</code> | Highway at 1,167,460,000 <br>by Georgi Gochev | <img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120240320010_small.png' />  |
-| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,8,0}}}</code> | High-period highway at 255,030,000 +10,000<br>By Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340080_small.png' /></a> |
-| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,4,0}}}</code> | High-period highway at 148,485,000 +1,000 <br>By Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340040.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340040_small.png' /></a>  |
+| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,8,0}}}</code> | Period-185,236 highway at 255,062,383<br>By Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340080_small.png' /></a> |
+| <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,4,0}}}</code> | Period-327,776 highway at 148,555,690<br>By Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340040.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220340040_small.png' /></a>  |
+| <code>{{{1,2,0}, {2,2,0}, {3,2,0}, {1,8,0}}}</code> | Period-964 highway, saltus 6,6, at 23,954,482,122<br>by Rosie Fay | |
+| <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code> | Period-174 highway, saltus -2,0, at 96,557,145,085<br>by Rosie Fay | |
 
 <h3>Resolved 1-state 5-color relative movement turmites</h3>
 
@@ -76,7 +78,7 @@ Turmites (2-state 2-color) that last more than a billion steps, or that have int
 | <code>{{{1,2,1}, {0,8,1}}, {{1,4,0}, {1,1,0}}}</code><br><code>{{{1,4,1}, {1,1,1}}, {{1,2,0}, {0,8,0}}}</code> | Langton switchback at 70,500,000 +100,000<br>By Georgi Gochev | <a href='http://gollygang.github.io/ruletablerepository/downloads/t22r121081140110.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t22r121081140110_small.png' /></a> |
 | <code>{{{1,2,1}, {0,4,0}}, {{0,1,0}, {1,1,1}}}</code><br><code>{{{0,1,1}, {1,1,0}}, {{1,2,0}, {0,4,1}}</code>| wedge at 67,689,229 | <img src='http://gollygang.github.io/ruletablerepository/downloads/{{{1,2,1},{0,4,0}},{{0,1,0},{1,1,1}}}.png' /> |
 | <code>{{{1,2,0}, {1,4,1}}, {{1,1,0}, {0,4,1}}}</code> | Highway at gen 63,278,000 +1000<br>(Period = 87512)<br>by Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t22r120141110041.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t22r120141110041_small.png' /></a>  |
-| <code>{{{1,4,1}, {0,1,0}}, {{1,2,0}, {1,1,1}}}</code> | Double highway at 36,104,340 +20<br>This rule produces islands<br>separated from the mainland.<br>by Mark Jeronimus | <a href='http://gollygang.github.io/ruletablerepository/downloads/t22r141010120111.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t22r141010120111_small.png' /></a> |
+| <code>{{{1,4,1}, {0,1,0}}, {{1,2,0}, {1,1,1}}}</code> | Double highway at 36,104,340 +20<br>This rule produces islands<br>connected to the mainland by highways, but, by 36M generations, the mainland has grown to reach the islands.<br>by Mark Jeronimus | <a href='http://gollygang.github.io/ruletablerepository/downloads/t22r141010120111.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t22r141010120111_small.png' /></a> |
 | <code>{{{0,2,1}, {1,1,0}}, {{1,1,0}, {1,1,1}}}</code> | Quadruple highway at 1,799,000 +1,000<br>Likes quadruple highways<br>by Ed Pegg | <a href='http://gollygang.github.io/ruletablerepository/downloads/t22r021110110111.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t22r021110110111_small.png' /></a>  |
 | <code>{{{1,2,1}, {0,8,1}}, {{1,2,1}, {1,1,0}}}</code><br><code>{{{1,2,0}, {1,1,1}}, {{1,2,0}, {0,8,0}}}</code> | Trapped in a complex shape at 1,132,000 +1000<br>An exhaustive search indicates this is the most<br>complex trap possible for all 2s2c turmites<br>starting in an empty world, and up to 10 billion<br>gens. by Mark Jeronimus | <img src='http://gollygang.github.io/ruletablerepository/downloads/t22r121081121110.png' /> |
 
@@ -118,100 +120,101 @@ There are currently <b>94</b> unresolved 1s4c turmites. Behavior is still chaoti
 <br>
 The population numbers are not the same as the area (number of unique visited cells), and as such will be on average 25% too low if a rule creates cells of state 0 within it's hull.<br>
 <br>
+All have been run to at least 100,000,000,000 generations or until resolved. x,y coordinates below are with respect to a turmite which starts facing 1,0.
 <table><thead><th> code </th><th> steps run </th><th> notes </th></thead><tbody>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,1,0}, {0,8,0}}}</code> </td><td> Still chaotic at 10,000,000,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310080_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,1,0}, {1,8,0}}}</code> </td><td> Still chaotic at 10,000,000,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310180.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310180_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,1,0}, {2,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {1,4,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,4,0}}}</code> </td><td> 12,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,1,0}, {0,8,0}}}</code> </td><td> Still chaotic at 100,000,000,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310080_small.png' /></a> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,1,0}, {1,8,0}}}</code> </td><td> Still chaotic at 100,000,000,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310180.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120210310180_small.png' /></a> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,1,0}, {2,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {1,4,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 4,000,000,000,000  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210340110.png'><img src='http://www.mathpuzzle.com/countsub.gif' /></a><br> -- Population 2106 -- very slow growth, internal slow Turing machine</td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,2,0}}}</code> </td><td> Still chaotic at 509,528,543,745<br>Area = ~209,799,168 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210380020.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120210380020_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {1,8,0}}}</code> </td><td> 1,180,000,000,000  </td><td> Lots of ternary counting.  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {2,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {3,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {1,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {2,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {2,8,0}}}</code> </td><td> 10,000,000,000  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220310280.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220310280_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,2,0}, {2,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {0,8,0}}}</code> </td><td> 5,000,000,000<br>symmetric, well-known rule  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220380080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220380080_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {3,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,1,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,1,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,1,0}, {2,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {2,1,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,4,0}}}</code> </td><td> Still chaotic at 11,000,000,000<br>Area = ~16,608,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120280310040.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120280310040_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {1,8,0}}}</code> </td><td> 25,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {0,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {1,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {2,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {3,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,2,0}}}</code> </td><td> Still chaotic at 19,697,965,569  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120280380020.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120280380020_small.png' /></a> </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {1,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 15,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {2,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,1,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,1,0}, {1,2,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {2,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {3,1,0}}}</code> </td><td> 100,000,000,000  </td><td>At ~24,188,000,000, starts building 2 diametrically opposed wedges.</td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {1,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {2,4,0}}}</code> </td><td> 100,000,000,000  </td><td>After ~90,600,000,000, builds 2 diametrically opposed highways. One is 5 wide and has rows of periods 1, 3, 5; 2/3 of the y=+1 row is always irregular. The other is 11 wide and has rows of periods 1, 2, 4, 6; half of the y=+1 row is always irregular.</td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,1,0}, {2,8,0}}}</code> </td><td> 100,000,000,000  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220310280.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220310280_small.png' /></a> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>Highway, preperiod 23954482122; period 964; saltus 6,6.</td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,2,0}, {2,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {0,8,0}}}</code> </td><td> 100,000,000,000<br>symmetric, well-known rule  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120220380080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120220380080_small.png' /></a> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,2,0}, {3,8,0}, {3,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,1,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,1,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,1,0}, {2,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,2,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,4,0}}}</code> </td><td> Still chaotic at 100,000,000,000<br>Area = ~16,608,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120280310040.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120280310040_small.png' /></a> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,1,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {1,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,2,0}, {3,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,2,0}}}</code> </td><td> Still chaotic at 100,000,000,000  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120280380020.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120280380020_small.png' /></a> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {1,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,8,0}, {3,8,0}, {2,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,1,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,1,0}, {1,2,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
 <tr><td> <code>{{{1,4,0}, {2,1,0}, {3,1,0}, {2,2,0}}}</code> </td><td> 1,816,220,995,841  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r140210310220.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r140210310220_small.png' /></a><br>Binary counting, makes width-4 extrusions out of the main hull;<br>see bottom at gens 41633 to 42084. -- Dean Hickerson<br>First big counter: ? - 803.43 billion.<br>Second big counter: 1.3~1.4 trillion - 1.600 trillion.<br>Third big counter: ~1.75 trillion - ~1.763 trillion.<br>Fourth big counter: ~1.78 trillion - (expected) 7*10<sup>33</sup>.<br>Short counters are easily spotted in the <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r140210310220_counterspots.jpg'>cell visit count map</a> </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {1,2,0}}}</code> </td><td> 14,310,000,000,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r140210320120.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r140210320120_small.png' /></a> (click for counting details)<br>This rule loves <i>ternary</i> counters inside it's hull.<br>First counter: from ~2,900,000 to ~1,868,000,000.<br>Second counter: from 1,870,000,000 to (projected) 14.6 trillion. </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {1,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {0,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {1,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {1,4,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {0,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {1,2,0}}}</code> </td><td> 15,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {1,8,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,4,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,4,0}, {3,2,0}, {1,1,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,4,0}, {2,4,0}, {3,2,0}, {2,1,0}}}</code> </td><td> 10,000,000,000  </td><td>   </td></tr></tbody></table>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>Highway, preperiod 96557145085; period 174; saltus -2,0.</td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {1,2,0}}}</code> </td><td> 14,310,000,000,000 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r140210320120.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r140210320120_small.png' /></a> (click for counting details)<br>This rule loves <i>ternary</i> counters inside it's hull.<br>First counter: from ~2,871,000 to ~1,868,000,000.<br>Second counter: from 1,870,924,000 to (projected) 14.6 trillion. </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {1,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {1,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,1,0}, {1,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,2,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {1,2,0}}}</code> </td><td> 10,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,2,0}, {3,8,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,4,0}, {3,2,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,4,0}, {3,2,0}, {1,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
+<tr><td> <code>{{{1,4,0}, {2,4,0}, {3,2,0}, {2,1,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr></tbody></table>
 
 <h3>Unresolved 1-state 5-color relative movement turmites</h3>
 
