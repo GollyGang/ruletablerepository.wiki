@@ -43,7 +43,7 @@ Turmites (1-state 4-color) that last more than a billion steps, or that have int
 
 <h3>Resolved 1-state 5-color relative movement turmites</h3>
 
-Turmites (1-state 5-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <b>615</b> unresolved turmites listed at the subpage, <a href='UnresolvedTurmites1States5Colors'>UnresolvedTurmites1States5Colors</a>.<br>
+Turmites (1-state 5-color) that last more than a billion steps, or that have interesting behavior (high-period highways, traps/wedges, islands, nice patterns). There are <b>574</b> unresolved turmites listed at the subpage, <a href='UnresolvedTurmites1States5Colors'>UnresolvedTurmites1States5Colors</a>.<br>
 
 | code | outcome | image |
 |:-----|:--------|:-----:|
@@ -55,6 +55,47 @@ Turmites (1-state 5-color) that last more than a billion steps, or that have int
 | <code>{{{1,4,0}, {2,1,0}, {3,2,0}, {4,1,0}, {2,4,0}}}</code> | highway at 148,978,433<br>by Ed Pegg Jr | |
 | <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {4,4,0}, {4,1,0}}}</code> | double highway at 136,800,000<br>by Georgi Gochev | |
 | <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,2,0}, {1,8,0}}}</code> | trap at 35,300,000<br>by Ed Pegg Jr | |
+| <code>{{{1,2,0},{2,1,0},{3,2,0},{4,8,0},{2,2,0}}}</code> | highway at 1301538189, period 98, saltus 0,2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,4,0},{4,1,0},{2,2,0}}}</code> | highway at 276757358, period 88, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,4,0},{4,1,0},{3,2,0}}}</code> | highway at 2002120074, period 144, saltus 0,-2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,8,0},{4,2,0},{4,1,0}}}</code> | highway at 5472298682, period 42, saltus -1,-1<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,1,0},{4,8,0},{0,1,0}}}</code> | highway at 1441545729, period 96, saltus -2,2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,2,0},{4,1,0},{0,8,0}}}</code> | highway at 7071821517, period 1519, saltus 6,13<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,2,0},{4,4,0},{1,8,0}}}</code> | highway at 3281052733, period 140, saltus 0,2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,2,0},{4,8,0},{0,2,0}}}</code> | highway at 8817704078, period 332, saltus -2,2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,2,0},{4,8,0},{1,1,0}}}</code> | highway at 231822155, period 112, saltus -2,0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,4,0},{4,8,0},{0,8,0}}}</code> | highway at 74190635, period 80, saltus -2,0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,8,0},{4,2,0},{1,1,0}}}</code> | highway at 169779758, period 92, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,1,0},{4,1,0},{3,8,0}}}</code> | highway at 9772987, period 49, saltus -2,1<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,1,0},{4,4,0},{0,1,0}}}</code> | highway at 138843634, period 124, saltus 0,2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,2,0},{4,2,0},{1,8,0}}}</code> | highway at 2412646, period 110, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,4,0},{4,8,0},{0,2,0}}}</code> | highway at 1002391344, period 4953, saltus 12,-17<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,8,0},{4,2,0},{0,2,0}}}</code> | highway at 9731529411, period 179, saltus 2,1<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,8,0},{3,2,0},{4,4,0},{0,4,0}}}</code> | highway at 4893974676, period 322274, saltus -107,9<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,8,0},{3,2,0},{4,4,0},{1,1,0}}}</code> | highway at 11955373, period 76, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,8,0},{3,4,0},{4,2,0},{0,2,0}}}</code> | highway at 272516201, period 106, saltus 0,-2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,8,0},{3,4,0},{4,4,0},{1,1,0}}}</code> | highway at 733269276, period 208, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,1,0},{3,1,0},{4,1,0},{2,2,0}}}</code> | highway at 8708075614, period 53, saltus -1,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,1,0},{3,1,0},{4,2,0},{2,8,0}}}</code> | highway at 11283153, period 33, saltus -1,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,1,0},{4,1,0},{0,8,0}}}</code> | highway at 3130206318, period 94, saltus 0,2<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,1,0},{4,8,0},{2,8,0}}}</code> | highway at 7486624993, period 162, saltus 0,-2<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,2,0},{4,1,0},{0,2,0}}}</code> | highway at 66301186, period 102, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,2,0},{4,1,0},{1,8,0}}}</code> | highway at 4925873, period 78, saltus -2,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,2,0},{4,8,0},{0,4,0}}}</code> | highway at 28208033, period 190, saltus 0,2<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,4,0},{4,2,0},{1,1,0}}}</code> | highway at 512935190, period 396, saltus -3,3<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,2,0},{3,4,0},{4,8,0},{1,8,0}}}</code> | highway at 238613221, period 144, saltus 2,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,4,0},{3,2,0},{4,1,0},{0,4,0}}}</code> | highway at 119832858, period 270, saltus -2,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,4,0},{3,2,0},{4,1,0},{3,8,0}}}</code> | highway at 119950543, period 57, saltus -1,0<br>by Rosie Fay | |
+| <code>{{{1,4,0},{2,4,0},{3,2,0},{4,2,0},{0,8,0}}}</code> | highway at 928283721, period 248, saltus 0,-2<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,2,0},{4,4,0},{3,1,0}}}</code> | double highway at ~3423000<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,2,0},{4,8,0},{4,1,0}}}</code> | double highway at ~653M<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,8,0},{4,1,0},{3,4,0}}}</code> | double highway at ~45M<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,1,0},{3,8,0},{4,4,0},{1,1,0}}}</code> | wedge at ~21M<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,2,0},{3,2,0},{4,8,0},{4,1,0}}}</code> | double highway at ~4283M<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,1,0},{4,1,0},{1,1,0}}}</code> | double highway at ~730M<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,2,0},{4,1,0},{3,1,0}}}</code> | double highway at ~4391M<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,4,0},{3,8,0},{4,8,0},{1,8,0}}}</code> | diamond at 0<br>by Rosie Fay | |
+| <code>{{{1,2,0},{2,8,0},{3,2,0},{4,1,0},{3,4,0}}}</code> | double highway at ~155M<br>by Rosie Fay | |
 
 <h3>Resolved 2-state 2-color relative movement turmites</h3>
 
