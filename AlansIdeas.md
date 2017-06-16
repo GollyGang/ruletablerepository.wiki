@@ -6,7 +6,7 @@ n_states: 20
 grid: yes
 space: euclidean
 sides: 4
-dimentions: 2
+dimensions: 2
 neighborhood: Moore
 symmetries: rotate4
 radius: 2
