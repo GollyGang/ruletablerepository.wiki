@@ -68,7 +68,7 @@ There are some sets of cellular automata that are best supported independently, 
 <tr><td> Larger than Life </td><td> range,bMin,bMax,sMin,sMax </td></tr></tbody></table>
 
 
-The final rule, Larger than Life, relies on large neighborhoods; these are not currently supported by Golly. Mirek's Cellebration (MCell) is one program capable of running these rules.<br>
+The final rule, Larger than Life, relies on large neighborhoods; these are supported by Golly 3.0 (up to range 500). Mirek's Cellebration (MCell) is another program capable of running these rules (but only up to range 10).<br>
 <br>
 CA on Penrose tilings have been intensively investigated by Susan Stepney et al.<br>
 <br>
