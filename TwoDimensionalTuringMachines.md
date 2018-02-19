@@ -142,7 +142,7 @@ Universal computation becomes possible for 1D Turing machines, as demonstrated b
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 233<br><br><code>{{{1,4,1},{0,1,0},{2,1,0}},{{2,1,0},{1,0,0},{1,1,0}}}</code> </td><td> 19<br><br>(same one) </td><td> If better machines exist then they take more than 10,000 steps or move more than 100 squares from the starting position. TJH March 2010. </td></tr>
-<tr><td> <b>2D</b> </td><td> 59348218<br><br><code>{{{1,2,1},{2,4,1},{2,0,0}},{{1,2,0},{1,1,1},{1,4,1}}}</code><br><br> </td><td> 888629<br><br>(same one)</td><td>If started facing 1,0, this one's range is x=-2510~3320 y=-305~201. If better machines exist then they take more than 100,000,000 steps or move more than 5000 squares from the starting position. RF Feb 2018. </td></tr>
+<tr><td> <b>2D</b> </td><td> 59348218<br><br><code>{{{1,2,1},{2,4,1},{2,0,0}},{{1,2,0},{1,1,1},{1,4,1}}}</code><br><br>  <a href="https://user-images.githubusercontent.com/647092/36380500-71d2faba-157a-11e8-8c22-5c68d35ad8e6.png"><img src="https://user-images.githubusercontent.com/647092/36380500-71d2faba-157a-11e8-8c22-5c68d35ad8e6.png" width="128px"></a></td><td> 888629<br><br>(same one)</td><td>If started facing 1,0, this one's range is x=-2510~3320 y=-305~201. If better machines exist then they take more than 100,000,000 steps or move more than 5000 squares from the starting position. RF Feb 2018. </td></tr>
 <tr><td> <b>3D+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <hr />
