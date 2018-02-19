@@ -1,5 +1,6 @@
 
 ## News ##
+  * <b>19th Feb 2018:</b> Rosalie Fay reports a new record for 2-state 3-color relative movement busy beavers: 59.35 million steps and 888,629 non-zero cells written.
   * <b>10th Feb 2013:</b> Georgi Gochev reports a new 2-state 2-color relative-movement non-halting busy beaver: 7.735 billion steps.
   * <b>8th Feb 2013:</b> Georgi Gochev reports a new 2-state 2-color relative-movement non-halting busy beaver: 240 million steps.
   * <b>6th Feb 2013:</b> New 2-state 2-color relative-movement non-halting busy beaver: 18.22 million steps.
@@ -67,14 +68,14 @@ This is a list of the best known [busy beavers](http://en.wikipedia.org/wiki/Bus
 
 <table><thead><th> </th><th> <b>2-state</b> </th><th> <b>3-state</b> </th><th> <b>4-state</b> </th></thead><tbody>
 <tr><td> <b>2-color</b> </td><td> 1D: 13 (4)<br>2D: 121 (37)<br>3D: ? </td><td> 1D: 82 (9)<br>2D: 21,790 (2,793)<br>3D+: ? </td><td> 1D: 48,186 (96)<br>2D: 287,251 (19,875)<br>3D+: ? </td></tr>
-<tr><td> <b>3-color</b> </td><td> 1D: 233 (19)<br>2D: 69,106 (5,060)<br>3D+: ? </td><td>  </td><td>  </td></tr>
+<tr><td> <b>3-color</b> </td><td> 1D: 233 (19)<br>2D: 59,348,218 (888,629)<br>3D+: ? </td><td>  </td><td>  </td></tr>
 <tr><td> <b>4-color</b> </td><td> 1D+: ? </td><td>  </td><td>  </td></tr></tbody></table>
 
 Detailed results and credits are listed below.<br>
 <br>
 <h3>Searching for new champions</h3>
 
-To find busy beavers you'll need a search program. Here's the one I was using to find some the results listed below: <a href='https://github.com/gollygang/terminatingturmites</a>
+To find busy beavers you'll need a search program. Here's the one I was using to find some the results listed below: https://github.com/gollygang/terminatingturmites
 
 For other programs, the wikipedia page on busy beavers will guide you.<br>
 <br>
