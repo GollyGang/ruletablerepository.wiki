@@ -1,6 +1,6 @@
 
 ## News ##
-  * <b>20th Feb 2018:</b> Rosalie Fay reports a new record for 2-state 3-color relative movement busy beavers: 2 million steps and 55,753 non-zero cells written.  
+  * <b>20th Feb 2018:</b> Rosalie Fay reports a new record for hex-grid 2-state 3-color relative movement busy beavers: 2 million steps and 55,753 non-zero cells written.  
   * <b>19th Feb 2018:</b> Rosalie Fay reports a new record for 2-state 3-color relative movement busy beavers: 59.35 million steps and 888,629 non-zero cells written.
   * <b>10th Feb 2013:</b> Georgi Gochev reports a new 2-state 2-color relative-movement non-halting busy beaver: 7.735 billion steps.
   * <b>8th Feb 2013:</b> Georgi Gochev reports a new 2-state 2-color relative-movement non-halting busy beaver: 240 million steps.
