@@ -285,8 +285,8 @@ These turmites take advantage of the notation 1=forward, 4=u-turn, 2=right, 8=le
 <br>
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1-state 2-color</b> </td><td> 29<br><br><code>{{{1, 4, 0}, {1, 5, 0}}}</code> </td><td> 15<br><br>(same one) </td><td> Discovered by Catsarefluffy<br>One dimensional</td></tr>
+<tr><td> <b>1-state 3-color</b> </td><td> 337<br><br><code>{{{1, 2, 0},{2, 4, 0},{1, 13, 0}}}</code> </td><td> 432<br><br>(same one) </td><td> Discovered by Catsarefluffy</td></tr>
 <tr><td> <b>2-state 2-color</b> </td><td> 122<br><br><code>{{{1, 2 ,0}, {1, 10, 1}}, {{1, 6, 1}, {0, 12, 1}}}</code> </td><td> 74<br><br>(same one) </td><td> Discovered by Catsarefluffy</td></tr>
-<tr><td> <b>3-state 3-color</b> </td><td> 204<br><br><code>{{{1, 2, 0}, {2, 8, 2}, {2, 1, 1}}, {{1, 1, 2}, {1, 1, 1}, {1, 8, 1}}, {{2, 10, 0}, {2, 8, 1}, {2, 8, 2}}}</code> </td><td> 256<br><br>(same one) </td><td> Discovered by Ed Pegg, Jr. </td></tr>
 <tr><td> <b>+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <b>Absolute movement, 1D, 3D+, triangular grid, hexagonal grid...</b>
