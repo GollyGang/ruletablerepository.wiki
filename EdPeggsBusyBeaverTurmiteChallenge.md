@@ -174,7 +174,7 @@ All have been run to at least 100,000,000,000 generations or until resolved. x,y
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,2,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,4,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {0,8,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 4,000,000,000,000  </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210340110.png'><img src='http://www.mathpuzzle.com/countsub.gif' /></a><br> -- Population 2106 -- very slow growth, internal slow Turing machine</td></tr>
+<tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {1,1,0}}}</code> </td><td> 4,000,000,000,000  </td><td> "Submarine Turmite"<br><a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210340110.png'><img src='http://www.mathpuzzle.com/countsub.gif' /></a><br> -- Population 2106 -- very slow growth, internal slow Turing machine</td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,4,0}, {1,8,0}}}</code> </td><td> 100,000,000,000  </td><td>   </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,1,0}}}</code> </td><td> 100,000,000,000  </td><td>  </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,1,0}, {3,8,0}, {0,2,0}}}</code> </td><td> Still chaotic at 509,528,543,745<br>Area = ~209,799,168 </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120210380020.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120210380020_small.png' /></a> </td></tr>
