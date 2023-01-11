@@ -1,6 +1,6 @@
 ## Introduction ##
 
-Codd's 1968 [book](http://www.addebook.com/it/uncategorized/cellular-automata_5471.html) describes his design for a self-replicating computer in an 8-state CA. This page contains a summary of that design, as recently [implemented](http://gollygang.github.io/ruletablerepository/downloads/Codd-self-rep.zip). You can read a more detailed description in Tim Hutton's [paper](http://www.sq3.org.uk/papers/Hutton_CoddsSelfReplicatingComputer_2010.pdf).
+Codd's 1968 [book](http://www.addebook.com/it/uncategorized/cellular-automata_5471.html) describes his design for a self-replicating computer in an 8-state CA. This page contains a summary of that design, as recently [implemented](http://gollygang.github.io/ruletablerepository/downloads/Codd-self-rep.zip). You can read a more detailed description in Tim Hutton's [paper](https://scholar.google.co.uk/citations?view_op=view_citation&hl=en&user=fLBzOiIAAAAJ&citation_for_view=fLBzOiIAAAAJ:LkGwnXOMwfcC).
 
 
 
