@@ -96,9 +96,9 @@ The first 10 are program tape commands, while sw stands for sense-and-wait and c
 
 ## Starting sequence ##
 
-  1. The injection receiver is where the machine is first triggered. It sets the periodic emitter running (emitting 7 signals) and sends a 7 signal along the input s0 to the control section.
-  1. The microprogram tells you that s0 sends the sequence: `M, x, xr, t12, sw`
-  1. This sequence expands to: `M, g7, A, g7, g6, A, g6, g5, A, g5, g5, A, g5, g4, A, g4, g6, A, g6, t12, g7, A, g7, g7, A, g7`. This sequence does the following:
+1. The injection receiver is where the machine is first triggered. It sets the periodic emitter running (emitting 7 signals) and sends a 7 signal along the input s0 to the control section.
+1. The microprogram tells you that s0 sends the sequence: `M, x, xr, t12, sw`
+1. This sequence expands to: `M, g7, A, g7, g6, A, g6, g5, A, g5, g5, A, g5, g4, A, g4, g6, A, g6, t12, g7, A, g7, g7, A, g7`. This sequence does the following:
     1. The gate M to the marker tape is opened. (All gates are initially closed.)
     1. Gate g7 in the coder is opened.
     1. Gate A is opened. This allows a signal from the periodic emitter to pass through A. Gate A is subordinate-restored; it closes itself when a signal goes through. So A closes after letting exactly one signal through.
