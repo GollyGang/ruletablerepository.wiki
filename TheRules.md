@@ -1,3 +1,9 @@
+# Archived #
+
+Note: This page is now somewhat out of date. See alternative sources:
+- Golly: https://golly.sourceforge.io/
+- LifeWiki: https://conwaylife.com/wiki/List_of_rule_tables_on_LifeWiki
+
 <!--- ************** IMPORTANT **************************************************
 If you change this page, please update the Golly Access Point too! Do it here:
 https://github.com/gollygang/ruletablerepository/edit/gh-pages/GollyAccessPoint.html 
