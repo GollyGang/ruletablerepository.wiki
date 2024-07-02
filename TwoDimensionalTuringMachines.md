@@ -189,7 +189,9 @@ Universal computation becomes possible for 1D Turing machines, as demonstrated b
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 47,176,870 </td><td> 4,098 </td><td> Marxen and Buntrock. </td></tr>
-<tr><td> <b>2D</b> </td><td> 25,772,988,638<br><br><code>{{{1,'N',1},{1,'',0}},{{1,'S',2},{0,'W',3}},{{0,'E',4},{0,'E',3}},{{1,'W',0},{0,'W',1}},{{0,'N',0},{0,'N',1}}}</code> </td><td> 935,508,401<br><br><code>{{{1,'N',1},{1,'',0}},{{0,'E',2},{1,'W',3}},{{1,'S',4},{0,'W',3}},{{1,'N',2},{1,'S',3}},{{1,'W',3},{0,'E',0}}}</code> </td><td> Georgi Gochev <geonwk@gmail.com>, Aug 2011. </td></tr></tbody></table>
+<tr><td> <b>2D</b> </td><td> 25,772,988,638<br><br><code>{{{1,'N',1},{1,'',0}},{{1,'S',2},{0,'W',3}},{{0,'E',4},{0,'E',3}},{{1,'W',0},{0,'W',1}},{{0,'N',0},{0,'N',1}}}</code> 
+![image](https://github.com/GollyGang/ruletablerepository/assets/647092/774fb532-d318-4a55-8499-34d222ac1933)
+</td><td> 935,508,401<br><br><code>{{{1,'N',1},{1,'',0}},{{0,'E',2},{1,'W',3}},{{1,'S',4},{0,'W',3}},{{1,'N',2},{1,'S',3}},{{1,'W',3},{0,'E',0}}}</code> </td><td> Georgi Gochev <geonwk@gmail.com>, Aug 2011. </td></tr></tbody></table>
 
 <hr />
 
