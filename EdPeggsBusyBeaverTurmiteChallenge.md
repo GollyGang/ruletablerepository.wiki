@@ -6,7 +6,7 @@ What turmite runs the longest before becoming predictable?
 
 |        | 2-color|3-color|4-color|5-color|6-color|
 |:-------|:-------|:------|:------|:------|:------|
-|1-state| 9,977 steps<br><code>{{{1,2,0}, {0,8,0}}}</code><br>Langton's Ant | 67,620,060 +10 steps<br><code>{{{1,2,0}, {2,1,0}, {0,4,0}}}</code><br>Hutton/Pegg<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved</a> | 96,557,145,085 steps<br><code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code><br>Rosie Fay<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>91 unresolved</a> | ~217,782,000,000 steps<br><code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code><br>Ed Pegg Jr<br> <a href='UnresolvedTurmites1States5Colors'>612 unresolved</a> | ??? |
+|1-state| 9,977 steps<br><code>{{{1,2,0}, {0,8,0}}}</code><br>Langton's Ant | 67,620,060 +10 steps<br><code>{{{1,2,0}, {2,1,0}, {0,4,0}}}</code><br>Hutton/Pegg<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_3-color_relative_movement_turmites'>9 unresolved</a> | 96,557,145,085 steps<br><code>{{{1,4,0}, {2,1,0}, {3,2,0}, {0,4,0}}}</code><br>Rosie Fay<br><a href='EdPeggsBusyBeaverTurmiteChallenge#Unresolved_1-state_4-color_relative_movement_turmites'>91 unresolved</a> | ~217,782,000,000 steps<br><code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code><br>Ed Pegg Jr<br> <a href='UnresolvedTurmites1States5Colors'>612 unresolved</a> | ~10,660,000,000,000 steps<br><code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {5,4,0}, {0,8,0}}}</code><br>CatsAreFluffy<br> |
 |2-state| 9,533,133,147,000 +2,000 steps<br><code>{{{0,1,1}, {0,4,0}}</code>,<br><code>{{1,4,0}, {1,2,1}}}</code><br>Mark Jeronimus<br><a href='UnresolvedTurmites2States2Colors'>570 unresolved</a> | 1.9*10^61 steps<br><code>{{{1,1,1}, {0,8,1}, {1,1,0}}</code>,<br><code>{{2,8,0}, {1,1,0}, {1,1,1}}}</code><br>Georgi Gochev | ??? | ??? |  ??? |
 |3-state| ??? |  ??? | ??? |  ??? |  ??? |
 |4-state| ??? |  ??? |  ??? | ??? |  ??? |
@@ -135,7 +135,8 @@ Does anyone understand why these work? Can someone calculate numbers for more in
 <table><thead><th> <code>{{{1,2,0}, {0,8,0}}}</code> </th><th> Langton's Ant: 9,977 steps before making a highway.</th><th> </th><th> <b>Best known for 1s2c</b> </th></thead><tbody>
 <tr><td> <code>{{{1,2,0}, {2,4,0}, {0,8,0}}}</code> </td><td> Highway at 2,670,085<br>by Ed Pegg Jr </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a>  </td><td> Beaten by 2 other 1s3c turmites </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {0,8,0}}}</code> </td><td> Highway at 1,589,104,000 +1,000<br>by Ed Pegg Jr </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120240340080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120240340080_small.png' /></a> </td><td> Beaten by 4 other 1s4c turmites </td></tr>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code> </td><td> Highway at 217,782,000,000 +10,000,000<br>by Ed Pegg Jr </td><td>  </td><td> <b>Best known for 1s5c</b> </td></tr></tbody></table>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code> </td><td> Highway at 217,782,000,000 +10,000,000<br>by Ed Pegg Jr </td><td>  </td><td> <b>Best known for 1s5c</b> </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {5,4,0}, {0,8,0}}}</code> </td><td> Highway at 10,660,000,000,000 +7,688,209,095<br>by CatsAreFluffy </td><td>  </td><td> <b>Best known for 1s6c</b> </td></tr></tbody></table>
 
 <h2>Unresolved Turmites</h2>
 
