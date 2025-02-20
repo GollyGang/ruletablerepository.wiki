@@ -20,8 +20,8 @@ Turmites (1-state 3-color) that last more than 2 million steps. There are <a hre
 | code | outcome| image |
 |:-----|:-------|:-----:|
 | <code>{{{1,2,0}, {2,1,0}, {0,4,0}}}</code> | Highway at 67,620,060 +10<br>by Hutton/Pegg | <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r120210040.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r120210040_small.png' /></a> |
-| <code>{{{1,4,0}, {2,2,0}, {1,8,0}}}</code> | Langton switchback at 18,490,000 +10,000<br>by Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r140220180.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r140220180_small.png' /></a>  |
-| <code>{{{1,2,0}, {2,4,0}, {0,8,0}}}</code> | Highway at 2,669,000 +1,000<br>by Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a> |
+| <code>{{{1,4,0}, {2,2,0}, {1,8,0}}}</code> | Langton switchback at 18,492,093<br>by Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r140220180.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r140220180_small.png' /></a>  |
+| <code>{{{1,2,0}, {2,4,0}, {0,8,0}}}</code> | Highway at 2,670,085<br>by Ed Pegg Jr | <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a> |
 
 <h3>Resolved 1-state 4-color relative movement turmites</h3>
 
@@ -133,7 +133,7 @@ Turmites (2-state 2-color) that last more than a billion steps, or that have int
 Does anyone understand why these work? Can someone calculate numbers for more in the series?<br>
 <br>
 <table><thead><th> <code>{{{1,2,0}, {0,8,0}}}</code> </th><th> Langton's Ant: 9,977 steps before making a highway.</th><th> </th><th> <b>Best known for 1s2c</b> </th></thead><tbody>
-<tr><td> <code>{{{1,2,0}, {2,4,0}, {0,8,0}}}</code> </td><td> Highway at 2,669,000 +1,000<br>by Ed Pegg Jr </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a>  </td><td> Beaten by 2 other 1s3c turmites </td></tr>
+<tr><td> <code>{{{1,2,0}, {2,4,0}, {0,8,0}}}</code> </td><td> Highway at 2,670,085<br>by Ed Pegg Jr </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t13r120240080_small.png' /></a>  </td><td> Beaten by 2 other 1s3c turmites </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {0,8,0}}}</code> </td><td> Highway at 1,589,104,000 +1,000<br>by Ed Pegg Jr </td><td> <a href='http://gollygang.github.io/ruletablerepository/downloads/t14r120240340080.png'><img src='http://gollygang.github.io/ruletablerepository/downloads/t14r120240340080_small.png' /></a> </td><td> Beaten by 4 other 1s4c turmites </td></tr>
 <tr><td> <code>{{{1,2,0}, {2,4,0}, {3,4,0}, {4,4,0}, {0,8,0}}}</code> </td><td> Highway at 217,782,000,000 +10,000,000<br>by Ed Pegg Jr </td><td>  </td><td> <b>Best known for 1s5c</b> </td></tr></tbody></table>
 
