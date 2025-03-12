@@ -263,7 +263,10 @@ All have been run to at least 100,000,000,000 generations or until resolved. x,y
 
 There are <b>612</b> turmites listed at <a href='UnresolvedTurmites1States5Colors'>UnresolvedTurmites1States5Colors</a>.<br>
 <br>
-I've run the first six of the list for 20 trillion steps. Here's step 20 trillion, and 20T+1. At around 21.5 trillion, I had a power failure.<br>
+I've run the first six of the list for 20 trillion steps. Here's step 20 trillion, and 20T+1. At around 21.5 trillion, I had a power failure.
+<br>
+CatsAreFluffy ran those six for around 852 trillion steps.
+<br>
 <img src='http://www.mathpuzzle.com/t15s20T.gif' />
 <img src='http://www.mathpuzzle.com/t15s20T+1.gif' />
 
