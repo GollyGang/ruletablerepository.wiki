@@ -1,5 +1,6 @@
 
 ## News ##
+  * <b>10th Decemebr 2026</b> Daniel Mouscher reports that {{{1,1,1},{1,1,2}},{{0,2,1},{1,4,0}},{{1,0,0},{0,2,0}}} is a new record 3-state 2-color relative-movement busy beaver, at an astonishing 463,830,835,649,161,752 steps before halting. This even beats the 4-state 2-color champion that was reported two days earlier! I will need to do some work with him to verify this, as it is beyond the reach of the simulators I have easy access to! He is working on a complete solve for that class of machine.
   * <b>8th December 2026:</b> [0xAttrition](https://github.com/0xAttrition) [finds](https://github.com/GollyGang/ruletablerepository/issues/9) a new record 4-state 2-color relative-movement busy beaver: 6.4 million steps and 239,389 non-zero cells written.
   * <b>12th March 2018:</b> Rosalie Fay reports new records for hex-grid 2-state 3-color relative movement busy beavers: one with 59 million steps and another with 227,345 non-zero cells written. Also a new record for triangular-grid 2-state 3-color relative movement busy beavers: 21 million steps and 44,594 non-zero cells written.
   * <b>6th March 2018:</b> Catsarefluffy discovers two new record-breaking extinction turmites for 1-state 2-colors and 2-state 2-colors.
@@ -71,7 +72,7 @@ This is a list of the best known [busy beavers](http://en.wikipedia.org/wiki/Bus
 <b>Relative movement</b>
 
 <table><thead><th> </th><th> <b>2-state</b> </th><th> <b>3-state</b> </th><th> <b>4-state</b> </th></thead><tbody>
-<tr><td> <b>2-color</b> </td><td> 1D: 13 (4)<br>2D: 121 (37)<br>3D: ? </td><td> 1D: 82 (9)<br>2D: 21,790 (2,793)<br>3D+: ? </td><td> 1D: 48,186 (96)<br>2D: 6,355,466 (239,389)<br>3D+: ? </td></tr>
+<tr><td> <b>2-color</b> </td><td> 1D: 13 (4)<br>2D: 121 (37)<br>3D: ? </td><td> 1D: 82 (9)<br>2D: 463,830,835,649,161,752 (?)<br>3D+: ? </td><td> 1D: 48,186 (96)<br>2D: ? <br>3D+: ? </td></tr>
 <tr><td> <b>3-color</b> </td><td> 1D: 233 (19)<br>2D: 59,348,218 (888,629)<br>3D+: ? </td><td>  </td><td>  </td></tr>
 <tr><td> <b>4-color</b> </td><td> 1D+: ? </td><td>  </td><td>  </td></tr></tbody></table>
 
@@ -125,7 +126,7 @@ For other programs, the wikipedia page on busy beavers will guide you.<br>
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 82<br><br><code>{{{1,1,1},{0,1,0}},{{1,4,0},{0,1,2}},{{1,1,0},{1,0,0}}}</code> </td><td> 9<br><br>(same one) </td><td> If better machines exist then they take more than 1,000 steps or move more than 50 squares from the starting position. Steps: TJH March 2010. Sigma: Allen H. Brady, unpublished. </td></tr>
-<tr><td> <b>2D</b> </td><td> 21,790<br><br><code>{{{1,2,1},{1,1,0}},{{1,2,1},{1,2,2}},{{1,0,0},{1,1,0}}}</code><br><br><img src="http://gollygang.github.io/ruletablerepository/downloads/RBB32.PNG"> </td><td> 2,793<br><br>(same one) </td><td> If it is not the best, the best will take more than 100,000,000 steps or move more than 5,000 squares from the starting position. TJH March 2010. [bounds raised RF Feb 2018]</td></tr>
+<tr><td> <b>2D</b> </td><td> 463,830,835,649,161,752<br><br><code>{{{1,1,1},{1,1,2}},{{0,2,1},{1,4,0}},{{1,0,0},{0,2,0}}}</code><br><br><img width="256" src="https://github.com/user-attachments/assets/75e20879-9304-4cdf-9bb8-f57a5be4501b" /> </td><td> ?<br><br>(same one) </td><td> An astonishing machine found by Daniel Mouscher, December 2026. (TJH hasn't yet been able to verify.)</td></tr>
 <tr><td> <b>3D</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <hr />
@@ -164,7 +165,7 @@ Universal computation becomes possible for 1D Turing machines, as demonstrated b
 
 <table><thead><th> </th><th> <b>S (steps)</b> </th><th> <b>Sigma (non-zero cells left)</b> </th></thead><tbody>
 <tr><td> <b>1D</b> </td><td> 48,186<br><br><code>{{{1,4,1},{1,1,0}},{{1,1,2},{0,1,0}},{{1,4,3},{0,1,3}},{{0,0,0},{1,4,0}}}</code> </td><td> 96<br><br><code>{{{1,4,1},{1,1,0}},{{1,1,2},{0,1,0}},{{1,1,0},{1,1,3}},{{1,0,0},{0,1,0}}}</code> </td><td> Allen H. Brady, unpublished. That's a pretty amazing leap from 107 steps, 13 cells! </td></tr>
-<tr><td> <b>2D</b> </td><td>6,355,466<br><br><code>{{{1,2,1},{1,2,2}},{{0,4,0},{0,2,3}},{{1,2,0},{1,1,2}},{{0,0,0},{1,8,0}}}</code><br><br><img width="128" alt="rel_turmite_4s2c" src="https://github.com/user-attachments/assets/2338fa84-6bb5-4b5e-b992-8632e65a9b6f" /> </td><td> 239,389<br><br>(same one) </td><td> Found by 0xAttrition, December 2026.</td></tr>
+<tr><td> <b>2D</b> </td><td>> ? </td><td> ? </td><td> </td></tr>
 <tr><td> <b>3D+</b> </td><td> ? </td><td> ? </td></tr></tbody></table>
 
 <hr />
